@@ -1,0 +1,129 @@
+/* ===========================
+   HOME PAGE STYLES
+   =========================== */
+
+#uvod {
+	background: linear-gradient(to bottom, var(--background-color), var(--surface-color));
+}
+
+/* Hero Section */
+.hero-section {
+	text-align: center;
+	padding: var(--spacing-2xl) var(--spacing-md);
+	margin-bottom: var(--spacing-xl);
+	animation: fadeIn 0.8s ease-out;
+}
+
+.hero-section h1 {
+	font-size: 3.5rem;
+	font-weight: 700;
+	background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	margin-bottom: var(--spacing-sm);
+	animation: slideIn 0.6s ease-out;
+}
+
+/* Content Section */
+.content-section {
+	max-width: 900px;
+	margin: 0 auto var(--spacing-xl);
+	width: 100%;
+	animation: slideIn 0.8s ease-out 0.2s backwards;
+}
+
+/* Info Cards */
+.info-card {
+	background: var(--surface-color);
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-lg);
+	padding: var(--spacing-lg);
+	margin-bottom: var(--spacing-lg);
+	box-shadow: var(--shadow-sm);
+	transition: all var(--transition-normal);
+}
+
+.info-card:hover {
+	border-color: var(--primary-color);
+	box-shadow: var(--shadow-md);
+	transform: translateY(-4px);
+}
+
+.info-card:nth-child(1) {
+	animation: slideInLeft 0.6s ease-out 0.3s backwards;
+}
+
+.info-card:nth-child(2) {
+	animation: slideInLeft 0.6s ease-out 0.4s backwards;
+}
+
+.info-card h3 {
+	color: var(--text-primary);
+	font-size: 1.5rem;
+	margin-bottom: var(--spacing-md);
+	position: relative;
+	padding-bottom: var(--spacing-sm);
+}
+
+.info-card h3::after {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 60px;
+	height: 3px;
+	background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+	border-radius: var(--radius-sm);
+}
+
+.info-card p {
+	color: var(--text-secondary);
+	line-height: 1.7;
+	margin-bottom: var(--spacing-sm);
+}
+
+.info-card p:last-child {
+	margin-bottom: 0;
+}
+
+/* CTA Section */
+.cta-section {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: var(--spacing-xl) 0;
+	margin-top: auto;
+	animation: slideIn 0.8s ease-out 0.5s backwards;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+@media (max-width: 768px) {
+	.hero-section h1 {
+		font-size: 2.5rem;
+	}
+
+	.content-section {
+		padding: 0 var(--spacing-md);
+	}
+
+	.info-card {
+		padding: var(--spacing-md);
+	}
+}
+
+@media (max-width: 480px) {
+	.hero-section {
+		padding: var(--spacing-xl) var(--spacing-sm);
+	}
+
+	.hero-section h1 {
+		font-size: 2rem;
+	}
+
+	.info-card h3 {
+		font-size: 1.25rem;
+	}
+}

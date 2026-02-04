@@ -1,0 +1,760 @@
+% Specifikace třídy dokumentu~a~základní velikosti písma.
+\documentclass[12pt, a4paper]{article}
+
+% Podpora češtiny
+\usepackage[utf8]{inputenc}
+\usepackage[IL2]{fontenc}
+\usepackage[T1]{fontenc}
+\usepackage[czech]{babel}
+\usepackage{pdfpages}
+%\usepackage{times}
+\usepackage{tabularx}
+
+% \usepackage{sectsty}
+% \allsectionsfont{\MakeUppercase}
+
+% Zarovnání tabulek
+\newcolumntype{Y}{>{\centering\arraybackslash}m{0.3\textwidth}}
+
+% Okraje stránky
+\usepackage[
+    left=30mm, 
+    right=30mm, 
+    top=40mm, 
+    bottom=30mm,
+]{geometry}
+
+% Americký styl odstavců
+\usepackage{parskip}
+
+% Sazba obrázků
+\usepackage{graphicx}
+\usepackage[backend=biber]{biblatex}
+\addbibresource{zdroje.bib}
+\graphicspath{{Images/}} % Při vkládání obrázků se bude prefixovat tato relativní cesta.
+
+% Barvičky~a~barevný text
+\usepackage[usenames, dvipsnames]{xcolor}
+\definecolor{success}{RGB}{25, 135, 84}
+
+% Velice praktický balík pro sazbu matematiky.
+\usepackage{amsmath}
+
+% Možnost změny rozvržení kapitol (pokročilejší záležitosti).
+\usepackage[explicit,compact]{titlesec}
+\titleformat{\chapter}[block]{\bfseries\huge}{\thechapter}{3ex}{#1}
+\titlespacing{\chapter}{0mm}{\baselineskip}{\baselineskip}
+
+% Při použití tohoto balíku začnou fungovat odkazy~v~textu.
+\usepackage[hidelinks]{hyperref}
+
+% Zařadí literaturu~a~seznamy do Obsahu.
+\usepackage[nottoc]{tocbibind}
+
+
+\newcommand{\codeshortstart}
+{
+    \nopagebreak
+    \begin{center}
+        \begin{minipage}{\textwidth}  
+}
+
+\newcommand{\codestart}
+{
+    \begin{center}
+        \begin{minipage}{\textwidth}
+    
+}
+
+\newcommand{\codeend}{
+        \end{minipage}
+    \end{center}
+}
+
+% Balík pro výpisy kódu
+\usepackage{listings}
+\usepackage{xcolor}
+
+% Definice barev pro zvýraznění syntaxe
+\definecolor{codebackground}{RGB}{248, 248, 248}
+\definecolor{codekeyword}{RGB}{0, 0, 255}
+\definecolor{codestring}{RGB}{163, 21, 21}
+\definecolor{codecomment}{RGB}{0, 128, 0}
+\definecolor{codenumber}{RGB}{9, 134, 88}
+
+% Definice barev pro bash
+\definecolor{bashblue}{RGB}{0, 0, 255}
+\definecolor{bashgreen}{RGB}{0, 128, 0}
+\definecolor{bashred}{RGB}{163, 21, 21}
+\definecolor{bashgray}{RGB}{128, 128, 128}
+
+% Definice dalších barev
+\definecolor{gray}{RGB}{128, 128, 128}
+
+% Definice jazyka JSON pro listings
+\lstdefinelanguage{json}{
+    morestring=[b]",
+    morecomment=[l]{//},
+    morecomment=[s]{/*}{*/},
+}
+
+% Definice jazyka JavaScript pro listings
+\lstdefinelanguage{javascript}{
+    keywords={const, let, var, function, return, if, else, for, while, await, import, export, default, from, async},
+    morestring=[b]",
+    morestring=[b]',
+    morestring=[b]`,
+    morecomment=[l]{//},
+    morecomment=[s]{/*}{*/},
+    sensitive=true
+}
+
+% Konfigurace lstlisting pro JSON
+\lstdefinestyle{jsonstyle}{
+    language=json,
+    basicstyle=\ttfamily\small,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    stepnumber=1,
+    numbersep=8pt,
+    showstringspaces=false,
+    breaklines=true,
+    frame=single,
+    backgroundcolor=\color{codebackground},
+    stringstyle=\color{codestring},
+    commentstyle=\color{codecomment},
+    keywordstyle=\color{codekeyword},
+    numberstyle=\tiny\color{gray}
+}
+
+% Konfigurace lstlisting pro JavaScript
+\lstdefinestyle{javascriptstyle}{
+    language=javascript,
+    basicstyle=\ttfamily\small,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    stepnumber=1,
+    numbersep=8pt,
+    showstringspaces=false,
+    breaklines=true,
+    frame=single,
+    backgroundcolor=\color{codebackground},
+    stringstyle=\color{codestring},
+    commentstyle=\color{codecomment},
+    keywordstyle=\color{codekeyword},
+    numberstyle=\tiny\color{gray}
+}
+
+% Globální nastavení pro listings
+\lstset{
+    basicstyle=\ttfamily\small,
+    commentstyle=\color{bashgreen},
+    frame=single,
+    literate=%
+    {á}{{\'a}}1
+    {č}{{\v{c}}}1
+    {ď}{{\v{d}}}1
+    {é}{{\'e}}1
+    {ě}{{\v{e}}}1
+    {í}{{\'i}}1
+    {ň}{{\v{n}}}1
+    {ó}{{\'o}}1
+    {ř}{{\v{r}}}1
+    {š}{{\v{s}}}1
+    {ť}{{\v{t}}}1
+    {ú}{{\'u}}1
+    {ů}{{\r{u}}}1
+    {ý}{{\'y}}1
+    {ž}{{\v{z}}}1
+    {Á}{{\'A}}1
+    {Č}{{\v{C}}}1
+    {Ď}{{\v{D}}}1
+    {É}{{\'E}}1
+    {Ě}{{\v{E}}}1
+    {Í}{{\'I}}1
+    {Ň}{{\v{N}}}1
+    {Ó}{{\'O}}1
+    {Ř}{{\v{R}}}1
+    {Š}{{\v{S}}}1
+    {Ť}{{\v{T}}}1
+    {Ú}{{\'U}}1
+    {Ů}{{\r{U}}}1
+    {Ý}{{\'Y}}1
+    {Ž}{{\v{Z}}}1
+}
+
+\renewcommand{\lstlistingname}{Výpis}
+
+% Začátek dokumentu
+\begin{document}
+
+% Titulní strana (prostředí minimálně odstraní číslo strany)
+\begin{titlepage}
+    \centering      % Odtud do konce prostředí bude vše na středu,
+    \Large          % velkými písmeny
+
+    %Vložení obrázku (ze složky `Images`)
+	\includegraphics[width=.7\textwidth]{fav}
+
+    Semestrální práce z předmětu
+
+    % Prázdná mezera mezi řádky znamená nový odstavec.
+    KIV/ZIM
+    
+    % Vertikální mezera 18 mm.
+    \vspace{18mm}	
+	{\Huge\bfseries Generátor návodu ve formátu PDF pro přípravu na dlouhodobý výpadek elektrického proudu}
+    \vspace{18mm}
+	
+    \today                          % Čas je získán ze systému.
+    \vfill                          % Vyplní prostor
+    \raggedright                    % Vše bude zarováno do leva.    
+    \vspace{\baselineskip}
+    \textbf{Autoři:} Martin~Vacek, Eliška~Hosteková,  Daniel~Sibolerski, Jan~Gabriel~Feřstek, Marek~Ondriáš, Martin~Opelka, Miroslav~Brož, Jáchym~Holeček, Jindřich~Reichl, Vadim~Vladov\\
+
+    \textbf{Kontakt:} Martin Vacek -- \url{vacekma@students.zcu.cz}
+\end{titlepage}
+
+
+\tableofcontents
+\clearpage
+% Text
+
+\section{Úvod}
+    Cílem projektu bylo navrhnout a realizovat jednoduché webové řešení, které pomůže domácnostem rychle zjistit, jak jsou připravené na dlouhodobý výpadek elektrického proudu (blackout) a co konkrétně mohou zlepšit. Výstupem je interaktivní dotazník: uživatel vyplní základní informace o domácnosti a odpoví na sadu otázek včetně checklistu vybavení. Na základě odpovědí systém vygeneruje personalizované doporučení -- praktické postupy, seznam prioritních kroků a věcí k doplnění. Důraz jsme kladli na srozumitelnost, rychlé vyplnění a využitelnost i pro běžného uživatele bez předchozích znalostí.
+
+    Výsledný web je dostupný na adrese \url{https://aether87.zcu.cz/}.
+
+\section{Cílové skupiny}
+    V rámci definování cílové skupiny jsme nejdříve vytvořili myšlenkovou mapu potenciálně zasažených a rizikových skupin, pro které může být blackout problematický (např. školy a školská zařízení, domácnosti, složky IZS (policie, hasiči), zdravotnictví, firmy nebo obce). U každé skupiny jsme zvažovali, jaké má specifické potřeby (např. odpovědnost za větší počet lidí, zajištění bezpečnosti, dostupnost informací, nutnost provozu kritických služeb) a jaké typické scénáře u ní při výpadku nastávají. Nakonec jsme jako primární cílovou skupinu vybrali domácnosti, protože tvoří nejpočetnější část obyvatelstva a zároveň se ukazuje, že právě běžné domácnosti bývají na blackout připravené nejméně. Často nemají jasný plán, neznají oficiální zdroje informací a podceňují základní vybavení pro delší výpadek. Zaměřením na domácnosti tedy dosahujeme největšího praktického dopadu: i malé zlepšení připravenosti u velkého počtu lidí může významně snížit stres, chaos a rizika v prvních hodinách a dnech blackoutu.
+
+
+\subsection{Školy a učitelé}
+\textbf{Charakteristika cílové skupiny:}
+    \begin{itemize}
+        \item Název: Učitelé / pedagogičtí pracovníci
+        \item Prostředí: škola, třídy, kabinet, školní budova (většinou provoz závislý na elektřině)
+        \item Zájem: bezpečí žáků/dětí, udržení klidu a organizace třídy, komunikace s vedením a rodiči, dodržení krizových postupů školy
+        \item Typická situace při blackoutu: náhlé přerušení výuky a technologií, potřeba rychle rozhodnout o režimu třídy (setrvání/evakuace), zajištění dohledu a informací bez běžných kanálů (internet, školní systém)
+    \end{itemize}
+    
+\subsection{Sociální pracovníci}
+    \textbf{Charakteristika cílové skupiny:}
+        \begin{itemize}
+            \item Název: Sociální pracovníci / pracovníci v sociálních službách
+            \item Prostředí: Terén i instituce (domovy, centra, zařízení), často práce přímo s klienty v domácnostech nebo v zařízeních s vyšší mírou zranitelnosti
+            \item Zájem: Péče o klienty, kteří mohou být při blackoutu výrazně ohroženi (senioři, osoby se zdravotním omezením, osoby závislé na pomoci), zajištění základních potřeb a koordinace pomoci
+            \item Omezení komunikace a dopravy, zhoršená dostupnost informací, zvýšený stres klientů, nutnost prioritizovat pomoc, případně řešit provoz zařízení bez běžných systémů
+        \end{itemize}
+
+
+\subsection{Domácnosti}
+
+\textbf{Charakteristika cílové skupiny:}
+\begin{itemize}
+    \item Název: Domácnost
+    \item Počet členů: 1--10 osob
+    \item Věk členů: 15--99 let
+    \item Typ bydlení: Byt nebo rodinný dům (vlastní nebo pronájem)
+    \item Příjem: Nízký až vyšší střední (rozdílné výdaje podle počtu osob)
+    \item Technologie: Většina používá smartphone, běžná přítomnost internetu v domácnosti
+    \item Zájem: Úspora financí, pohodlí, péče o domácnost, někdy hobby spojené s bydlením (zahrada, vaření, údržba, design)
+\end{itemize}
+
+\vspace{2mm}
+\textbf{Tři ukázkové osoby:}
+\begin{enumerate}
+    \item \textbf{Martin, 29 let}
+    \begin{itemize}
+        \item Počet členů domácnosti: 1 (žije sám v nájmu)
+        \item Bydlení: Malý městský byt
+        \item Práce: Ajťák ve větší firmě
+        \item Zájem: Technologie, fitness, jednoduché a pohodlné řešení pro domácnost.
+    \end{itemize}
+    \item \textbf{Jana a Tomáš, 41 a 44 let}
+    \begin{itemize}
+        \item Počet členů domácnosti: 4 (dva školáci)
+        \item Bydlení: Rodinný dům na okraji města
+        \item Práce: Jana zdravotní sestra, Tomáš mistr na stavbě
+        \item Zájem: Úspora výdajů, víkendové aktivity, zahrada, vaření.
+    \end{itemize}
+    \item \textbf{Paní Marie, 72 let}
+    \begin{itemize}
+        \item Počet členů domácnosti: 1 (vdova)
+        \item Bydlení: Vlastní byt v menším městě
+        \item Práce: Důchod
+        \item Zájem: Zdraví, jednoduché domácí vybavení, péče o rostliny, tradiční česká jídla.
+    \end{itemize}
+\end{enumerate}
+
+
+\section{Vstupní dotazníkové šetření}
+\subsection{Školy a učitelé}
+    V rámci úvah o rozšíření projektu na další krizové skupiny jsme připravili také samostatné dotazníkové šetření zaměřené na školy a učitele, protože školní prostředí má při blackoutu specifické potřeby (zodpovědnost za větší počet dětí, nutnost rychlé organizace a bezpečnostní postupy). Dotazník byl koncipován tak, aby zmapoval nejen obecné povědomí o blackoutu, ale hlavně praktickou připravenost školy. 
+    \begin{itemize}
+        \item Zda mají zaměstnanci jasně dané postupy.
+        \item Jak by probíhala komunikace s vedením a rodiči bez běžných kanálů.
+        \item Jak by se řešila evakuace nebo setrvání ve škole.
+        \item Otázky, zda učitelé se cítí dostatečně připraveni a proškoleni.
+    \end{itemize}
+    
+    Výstup šetření nám ukázal hlavně slabá místa v připravenosti učitelů na úrovni praxe. Přestože 9 z 13 respondentů uvedlo, že na jejich škole v posledních dvou letech proběhlo nějaké krizové cvičení/školení (mimo požární poplach), v dalších otázkách vychází, že konkrétní připravenost na blackout je spíš nízká: seznámení s jasným postupem/krizovým plánem od vedení vyšlo průměrně. Podobně nízko dopadla i otázka, zda mají od vedení dostatek informací pro zvládnutí situace ve třídě. Naopak o něco lépe vycházela sebedůvěra v komunikaci se žáky a zvládnutí situace ve třídě.
+    
+    Za nejvýraznější problém se ukázala materiální připravenost ve třídách: 11 z 13 respondentů uvedlo, že nemá ve třídě ani u sebe žádné nouzové vybavení nezávislé na elektřině. U kontaktů na rodiče je situace lepší, ale stále ne ideální. Více jak polovina respondentů má aktuální papírový seznam, ale zbytek spoléhá na seznam elektronický nebo si nejsou jisti jeho aktuálností. V otevřených odpovědích se pak opakovaly konkrétní požadavky typu manuál/postup, jedno fundované školení, brožurka, vybavení do třídy (baterka, deky), případně vytištěné seznamy.
+    
+    Celkově nám průzkum potvrdil, že školní prostředí by si zasloužilo samostatnou verzi generátoru. Méně zaměřenou na domácí zásoby a více na organizační postupy, krizovou komunikaci, role a minimální vybavení tříd, protože právě v těchto oblastech se ukázaly největší mezery.
+
+    \begin{figure}[h]
+        \centering
+        \includegraphics[width=1\textwidth]{chart}
+        \caption{Proběhlo na vaší škole v posledních 2 letech cvičení nebo školení zaměřené na krizové situace (jiné než požární poplach)?}
+        \label{fig:chart}
+    \end{figure}
+\subsection{Sociální pracovníci}
+    Součástí naší snahy rozšířit projekt i na další krizové skupiny byl také dotazník zaměřený na připravenost sociálních pracovníků, protože právě oni se v krizových situacích často podílejí na pomoci zranitelným osobám a mohou řešit specifické problémy jako péči o klienty, komunikaci, koordinaci a zajištění základních potřeb. Dotazník jsme připravili a rozeslali s cílem získat alespoň orientační data o jejich postupech, vybavení a vnímaných rizicích při blackoutu. Bohužel se nám však nepodařilo získat žádné vyplněné odpovědi.
+
+\subsection{Domácnosti}  
+    Vstupní dotazníkové šetření jsme použili jako základní ověření toho, jak domácnosti blackout vnímají, jak jsou na něj připravené a kde mají největší slabiny. Dotazník kombinoval otázky na (1) charakteristiku domácnosti, (2) subjektivní připravenost a orientaci v informacích a (3) konkrétní vybavenost. Součástí byly i otevřené otázky, které doplnily kontext.
+
+\begin{itemize}
+    \item \textbf{Základní informace:} věk, typ bydlení, velikost místa bydliště, případně zdravotní závislost na elektřině v domácnosti.
+    \item \textbf{Postoje a připravenost:} vnímaná pravděpodobnost blackoutu, znalost oficiálních zdrojů informací, existence rodinného plánu.
+    \item \textbf{Vybavenost:} svítilna, powerbanka, hotovost, zásoba vody a potravin, rádio na baterie, alternativa topení apod.
+    \item \textbf{Otevřené odpovědi:} největší obavy, zdroje informací bez internetu, očekávání od státu/obcí.
+\end{itemize}
+
+    Odpovědi pokryly domácnosti z bytů i rodinných domů a z různě velkých sídel; objevily se i domácnosti se zdravotně závislou osobou. Výsledky ukázaly rozdíl mezi deklarovanou znalostí dopadů výpadku a reálným pocitem připravenosti. Nejčastější slabiny se týkaly rodinného plánu a orientace v tom, kde hledat ověřené informace při omezené dostupnosti internetu.
+    
+    V části vybavenosti se potvrdilo, že základní položky (svítilna, powerbanka) má většina domácností, ale pro delší výpadek chybí klíčové prvky: zejména zásoba vody na několik dní (přibližně polovina respondentů), rádio na baterie a alternativa k elektrickému topení (přibližně třetina respondentů). Otevřené odpovědi často zmiňovaly obavy z paniky, omezené zdravotní péče a nejistoty v informacích.
+    
+    Zjištění jsme přímo promítli do návrhu webu: dotazník uživatele vede k vytvoření jednoduchého plánu, upozorňuje na nejkritičtější zásoby (voda, informace/offline komunikace) a nabízí konkrétní kroky pro první hodiny a dny výpadku. Důraz jsme dali na praktické checklisty a doporučení místo obecných rad.
+
+    \begin{figure}[]
+        \centering
+        \includegraphics[width=1\textwidth]{chart1}
+        \caption{Počet lidí v domácnosti}
+        \label{fig:chart1}
+    \end{figure}
+
+    \begin{figure}[]
+        \centering
+        \includegraphics[width=1\textwidth]{chart2}
+        \caption{Máte doma rádio na baterie?}
+        \label{fig:chart2}
+    \end{figure}
+
+\clearpage
+\section{Realizace generátoru}
+Aplikace pro generování personalizovaných \verb"PDF" návodů je navržena jako webová aplikace využívající dvouvrstvou architekturu -- \verb"frontend" realizovaný jako single-page aplikace (SPA) a \verb"backend" realizovaný jako server zajišťující generování \verb"PDF" souborů z výsledné webové stránky.
+
+\subsection{Architektura aplikace}
+Aplikace je rozdělena do následujících vrstev:
+
+\begin{itemize}
+    \item \textbf{Frontend} -- uživatelské rozhraní postavené na \verb"React frameworku",
+    \item \textbf{Backend} -- \verb"Node.js" server pro generování \verb"PDF" z \verb"HTML" obsahu,
+    \item \textbf{Data} -- \verb"JSON" soubory obsahující strukturovaný obsah dotazníků a výsledných dokumentů.
+\end{itemize}
+
+\subsection{Uživatelské rozhraní}
+Pro \verb"frontend" jsou použity hlavně následující technologie:
+
+\begin{itemize}
+    \item \textbf{React 19.2.0} -- knihovna jazyka \verb"JavaScript" pro tvorbu uživatelských rozhraní,
+    \item \textbf{TypeScript 5.9.3} -- staticky typovaná nadstavba \verb"JavaScriptu" zvyšující spolehlivost kódu,
+    \item \textbf{Vite 7.2.2} -- nástroj pro sestavení a vývojářský server poskytující rychlý vývoj a optimalizovaný výsledek pro produkci,
+    \item \textbf{Material-UI (MUI) 7.3.5} -- knihovna pro uživatelská rozhraní implementující \verb"Material Design" pro jednotný vzhled aplikace,
+    \item \textbf{React Router 7.9.6} -- knihovna pro přesměrování mezi jednotlivými stránkami aplikace.
+\end{itemize}
+
+\textbf{Struktura zdrojového kódu frontendu:}
+\begin{itemize}
+    \item \texttt{src/pages/} -- stránky aplikace (domovská stránka, výběr cílové skupiny, dotazník, výsledky),
+    \item \texttt{src/components/} -- \verb"React" komponenty (formuláře, navigace výsledků),
+    \item \texttt{src/atoms/} -- atomické komponenty pro znovupoužitelné prvky (tlačítka, výběrová pole),
+    \item \texttt{src/css/} -- styly a \verb"CSS" soubory,
+    \item \texttt{src/types/} -- definice typů (\verb"TypeScript"),
+    \item \texttt{data/} -- \verb"JSON" soubory s obsahem pro jednotlivé cílové skupiny.
+\end{itemize}
+
+\subsection{Backend}
+Backend server je implementován jako soběstačná \verb"Node.js" aplikace, která používá následující technologie:
+
+\begin{itemize}
+    \item \textbf{Express} -- webový \verb"framework" pro \verb"Node.js",
+    \item \textbf{Playwright} -- knihovna pro spuštění \verb"Chromium" k renderování \verb"PDF" dokumentu z \verb"HTML" obsahu,
+    \item \textbf{CORS} -- umožňuje webovým stránkám z jedné domény bezpečně načítat zdroje z jiné domény (komunikace \verb"frontend"u a \verb"backend"u),
+\end{itemize}
+
+Server poskytuje \verb"REST API" s následujícími koncovými body:
+\begin{itemize}
+    \item \texttt{POST /api/generate-pdf} -- přijímá \verb"HTML" obsah z uživatelem vygenerované stránky a vrací vygenerované \verb"PDF" (pro stažení),
+    \item \texttt{GET /health} -- ověření funkčnosti a stavu serveru.
+\end{itemize}
+
+Server běží standardně \textbf{na portu 3001}. Při generování \verb"PDF" používá knihovnu \verb"Playwright" k~vytvoření instance prohlížeče využívající \verb"Chromium", do kterého načte poskytnutý HTML obsah a vyexportuje ho jako PDF dokument s~formátem A4 a~13mm okraji.
+
+\subsection{Struktura JSON databáze}
+Klíčovým prvkem aplikace je jednotná \verb"JSON" struktura, která propojuje otázky dotazníku s~obsahem výsledného dokumentu. Data jsou organizována podle jednotlivých cílových skupin do samostatných JSON souborů:
+\begin{itemize}
+    \item \texttt{sections\_obcan.json},
+    \item \texttt{sections\_obchodnik.json},
+    \item \texttt{sections\_ucitel.json}.
+\end{itemize}
+Tyto soubory jsou doplněny společným souborem \texttt{sections\_common.json} obsahujícím základní informace společné pro všechny cílové skupiny. Do složky \verb"data", ve které jsou tyto soubory uloženy, je možné takto přidávat jiné cílové skupiny s minimální úpravou kódu, což je podrobněji popsáno v sekci \ref{sec:vetveni_podle_cilovych_skupin}.
+
+Každý soubor obsahuje dvě hlavní části na kořenové úrovni:
+\begin{itemize}
+    \item \textbf{sections} -- pole sekcí výsledného dokumentu s~textem, odstavci a~otázkami dotazníku,
+    \item \textbf{checklists} -- pole kontrolních seznamů doporučených pomůcek a~položek k~přípravě.
+\end{itemize}
+
+Doménový model propojující objekty v každém \verb"JSON" souboru je uveden na obrázku \ref{fig:domenovy_model}.
+
+\begin{figure}[]
+    \centering
+    \includegraphics[width=1\textwidth]{domenovy_model}
+    \caption{Doménový model propojující objekty v \texttt{JSON} struktuře}
+    \label{fig:domenovy_model}
+\end{figure}
+
+\subsubsection{Sekce (\texttt{sections})}
+Každá sekce reprezentuje tematický celek výsledného dokumentu (např. "Zdroj energie", "Komunikace", "Mobilita"). Příklad struktury sekce je uveden ve výpisu~\ref{lst:sections}.
+
+\codestart
+\begin{lstlisting}[style=jsonstyle, caption={Struktura sekce v JSON}, label={lst:sections}]
+{
+  "id": 6000,
+  "title": "Zdroj energie",
+  "keywords": ["baterie", "powerbanka", "osvětlení"],
+  "subsections": [...],
+  "questions": [...]
+}
+\end{lstlisting}
+\codeend
+
+Atributy tohoto objektu jsou:
+\begin{itemize}
+    \item \texttt{id} (\verb"number") -- unikátní identifikátor sekce\footnote{identifikátory jsou zvoleny jako čísla se skokem 1000, kdy 1000 znamená první sekci -- toto usnadňuje přidávání dalších sekcí bez nutnosti změny struktury},
+    \item \texttt{title} (\verb"string") -- název sekce zobrazený v~dokumentu,
+    \item \texttt{keywords} (\verb"array") -- klíčová slova pro vyhledávání a~kategorizaci,
+    \item \texttt{subsections} (\verb"array") -- pole podsekcí obsahujících konkrétní textový obsah,
+    \item \texttt{questions} (\verb"array") -- pole otázek dotazníku vztahujících se k~této sekci.
+\end{itemize}
+
+\subsubsection{Podsekce (\texttt{subsections})}
+Podsekce reprezentují konkrétní textový obsah, který se může nebo nemusí zobrazit v~závislosti na odpovědích uživatele. Příklad struktury podsekce je uveden ve výpisu~\ref{lst:subsections}.
+
+\codestart
+\begin{lstlisting}[style=jsonstyle, caption={Struktura podsekce}, label={lst:subsections}]
+{
+  "id": 6002,
+  "default": false,
+  "title": "Zásoba baterií",
+  "text": [
+    "Je doporučeno mít dostatečné množství baterií...",
+    "Při výběru baterií volte různé velikosti..."
+  ]
+}
+\end{lstlisting}
+\codeend
+
+Atributy objektu podsekce jsou:
+\begin{itemize}
+    \item \texttt{id} (\verb"number") -- unikátní identifikátor podsekce\footnote{identifikátory jsou zvoleny jako čísla inkrementující se o 1 od čísla sekce (například sekce s \verb"id" 6000 má podsekce 6001, 6002, ...)}
+    \item \texttt{default} (\verb"boolean") -- pokud je \texttt{true}, podsekce se zobrazí vždy bez ohledu na odpovědi uživatele,
+    \item \texttt{title} (\verb"string") -- název podsekce,
+    \item \texttt{text} (\verb"array") -- pole odstavců textu (každý prvek pole je jeden odstavec).
+\end{itemize}
+
+\subsubsection{Otázky a odpovědi (\texttt{questions})}
+Otázky v~dotazníku jsou propojeny s~podsekcemi prostřednictvím pole \\ \texttt{corSubsections}~(corresponding subsections). Každá odpověď může odkazovat na žádnou, jednu nebo více podsekcí. Příklad struktury otázky je uveden ve výpisu~\ref{lst:questions}.
+
+\codestart
+\begin{lstlisting}[style=jsonstyle, caption={Struktura otázky a odpovědí}, label={lst:questions}]
+{
+  "id": 1,
+  "text": "Máte doma dostatečnou zásobu baterií?",
+  "context": "Vysvětlení důležitosti otázky...",
+  "answers": [
+    {
+      "text": "Ano.",
+      "corSubsections": []
+    },
+    {
+      "text": "Ne.",
+      "corSubsections": [6002]
+    }
+  ]
+}
+\end{lstlisting}
+\codeend
+
+Objekt \uv{otázka} obsahuje atributy:
+\begin{itemize}
+    \item \texttt{id} (\verb"number") -- identifikátor otázky v~rámci sekce,
+    \item \texttt{text} (\verb"string") -- text otázky zobrazený uživateli,
+    \item \texttt{context} (\verb"string") -- dodatečné vysvětlení nebo kontext zobrazený u otázky,
+    \item \texttt{answers} (\verb"array") -- pole možných odpovědí (pro výběr uživatelem).
+\end{itemize}
+
+Objekt s odpovědí má následující atributy:
+\begin{itemize}
+    \item \texttt{text} (\verb"string") -- text odpovědi,
+    \item \texttt{corSubsections} (\verb"array") -- pole \verb"id" podsekcí, které se mají zobrazit při výběru této odpovědi; prázdné pole znamená, že odpověď nepřidává žádný dodatečný obsah.
+\end{itemize}
+
+\subsubsection{Kontrolní seznamy (checklists)}
+Kontrolní seznamy poskytují uživateli přehledný seznam doporučených položek k~pořízení. Příklad struktury kontrolního seznamu je uveden ve výpisu~\ref{lst:checklists}.
+
+\codestart
+\begin{lstlisting}[style=jsonstyle, caption={Struktura kontrolního seznamu}, label={lst:checklists}]
+{
+  "id": 1,
+  "title": "Energie a osvětlení",
+  "items": [
+    "Zásoba baterií minimálně na týden",
+    "Nabité powerbanky",
+    "Solární panel nebo generátor"
+  ]
+}
+\end{lstlisting}
+\codeend
+
+Identifikátor je zvolen jako číslo zvětšující se od 1 výše.
+
+\subsubsection{Logika sestavení výsledného dokumentu}
+Proces sestavení personalizovaného dokumentu probíhá následovně:
+
+\begin{enumerate}
+    \item \textbf{Načtení dat} -- Při výběru cílové skupiny se načte příslušný \verb"JSON" soubor:
+    \begin{itemize}
+        \item \verb"sections_obcan.json",
+        \item \verb"sections_obchodnik.json",
+        \item \verb"sections_ucitel.json",
+    \end{itemize}
+    společně se sdíleným souborem \verb"sections_common.json".
+
+    \item \textbf{Zobrazení otázek} -- Aplikace projde všechny otázky, které jsou pak zobrazeny uživateli postupně.
+
+    \item \textbf{Sběr odpovědí} -- Při každé odpovědi se zaznamenají ID podsekcí z~pole \texttt{corSubsections} podle dané odpovědi.
+
+    \item \textbf{Agregace podsekcí} -- Po dokončení dotazníku aplikace agreguje všechny ID podsekcí z~odpovědí uživatele a~přidá všechny podsekce označené jako \texttt{default: true}.
+
+    \item \textbf{Vykreslení dokumentu} -- Výsledný dokument obsahuje pouze ty podsekce, které:
+    \begin{itemize}
+        \item Mají příznak \texttt{default: true}, nebo
+        \item Jejich ID je obsaženo v~seznamu vybraných podsekcí (na základě odpovědí uživatele).
+    \end{itemize}
+
+    \item \textbf{Generování PDF} -- Výsledný \verb"HTML" dokument se zasílá na backend server přes koncový bod \verb"/api/generate-pdf", kde je pomocí převeden na \verb"PDF" a vrácen uživateli pro automatické stahování.
+\end{enumerate}
+
+\textbf{Příklad propojení:} Pokud uživatel odpoví "Ne" na otázku "Máte doma dostatečnou zásobu baterií na alespoň 7 dní?", aplikace přidá do výsledného dokumentu podsekci s~ID 6002 ("Zásoba baterií"), která obsahuje podrobné informace o~tom, jaké baterie a~v~jakém množství si pořídit.
+
+\subsection{Informační architektura aplikace}
+Aplikace je navržena jako lineární proces s~větvením podle cílové skupiny. Uživatelské rozhraní je rozděleno do čtyř hlavních stránek, mezi kterými uživatel postupuje pomocí \verb"React Router".
+
+\subsubsection{Navigační tok aplikace}
+\begin{enumerate}
+    \item \textbf{Domovská stránka (\verb"/")} -- Uvítací stránka s~popisem aplikace a~tlačítkem pro zahájení procesu.
+
+    \item \textbf{Výběr cílové skupiny (\verb"/questionnaire")} -- Uživatel si vybírá z~předefinovaných cílových skupin:
+    \begin{itemize}
+        \item Běžný občan (\texttt{obcan})
+        \item Učitel (\texttt{ucitel})
+        \item Obchodník (\texttt{obchodnik})
+    \end{itemize}
+
+    \item \textbf{Dotazník pro vybranou skupinu (/questionnaire/:targetGroupId)} -- Stránka s~dotazníkem specifickým pro vybranou cílovou skupinu. Uživatel postupně odpovídá na otázky vztahující se k~jeho situaci. Otázky jsou prezentovány postupně jedna po druhé, přičemž uživatel může navigovat zpět k~předchozím otázkám a~měnit své odpovědi.
+
+    \item \textbf{Výsledky (/results/:targetGroupId)} -- Stránka zobrazující personalizovaný dokument sestavený na základě odpovědí uživatele. Dokument obsahuje:
+    \begin{itemize}
+        \item společný obsah ze souboru \texttt{sections\_common.json},
+        \item podsekce označené jako \texttt{default: true} z~příslušného souboru cílové skupiny,
+        \item podsekce vybrané na základě odpovědí uživatele,
+        \item kontrolní seznamy doporučených položek.
+    \end{itemize}
+    Uživatel může dokument prohlížet, tisknout nebo stáhnout jako PDF.
+\end{enumerate}
+
+\subsubsection{Větvení podle cílových skupin} \label{sec:vetveni_podle_cilovych_skupin}
+Každá cílová skupina má vlastní JSON soubor s~obsahem přizpůsobeným jejím specifickým potřebám. Například:
+
+\begin{itemize}
+    \item \textbf{Běžný občan} -- Zaměřuje se na domácnost, základní přežití, péči o~rodinu
+    \item \textbf{Učitel} -- Obsahuje specifické sekce o~řízení školy při výpadku, péči o~děti, komunikaci s~rodiči
+    \item \textbf{Obchodník} -- Zahrnuje témata jako zabezpečení zboží, vedení evidence bez elektronických systémů, komunikace se zákazníky
+\end{itemize}
+
+Při výběru cílové skupiny aplikace načte příslušný \verb"JSON" soubor pomocí dynamického importu:
+\codeshortstart
+\begin{lstlisting}[style=javascriptstyle]
+const data = await import(`@data/sections_${targetGroupId}.json`);
+\end{lstlisting}
+\codeend
+
+Pokud je nutné přidat další sekce pro další cílovou skupinu, je nutné přidat do složky \verb"data" nový soubor \verb"sections_"$\langle$\verb"nazev_cilove_skupiny"$\rangle$\verb".json". Dále je potřeba přidat v souboru \verb"src/types/targetGroups.d.ts" do řádku
+\codeshortstart
+\begin{lstlisting}[style=javascriptstyle]
+export type TargetGroupId = "obcan" | "ucitel" | "obchodnik";
+\end{lstlisting}
+\codeend
+další cílovou skupinu, například takto:
+\codeshortstart
+\begin{lstlisting}[style=javascriptstyle]
+export type TargetGroupId = "obcan" | "ucitel" | "obchodnik" | "socialni_pracovnik";
+\end{lstlisting}
+\codeend
+a do pole \verb"TARGET_GROUPS" přidat nový objekt \verb"TargetGroup". Příklad tohoto objektu pro oběžného občana je uveden ve výpisu \ref{lst:target_group_bezny_obcan} .
+\codestart
+\begin{lstlisting}[style=jsonstyle, caption={Příklad \texttt{TargetGroup} pro běžného občana}, label={lst:target_group_bezny_obcan}]
+{
+    id: "obcan",
+    name: "Běžný občan",
+    description: "Dotazník pro běžné občany"
+}
+\end{lstlisting}
+\codeend
+
+\subsubsection{Stav aplikace a předávání dat}
+Aplikace využívá kombinaci lokálního stavu (\verb"React hooks") a~\verb"URL" parametrů pro správu toku dat:
+
+\begin{itemize}
+    \item \texttt{targetGroupId} -- uložen v~\verb"URL" jako parametr, určuje vybranou cílovou skupinu,
+    \item \texttt{selectedSubsectionsId} -- pole \verb"ID" vybraných podsekcí, ukládá se během vyplňování dotazníku a~předává se na stránku výsledků prostřednictvím knihovny \verb"React Router" \verb"location.state",
+    \item \texttt{sectionsData} -- načtená \verb"JSON" data pro danou cílovou skupinu, také předávaná přes \verb"location.state".
+\end{itemize}
+
+\subsection{Vývojové a produkční prostředí}
+Pro vývoj se používá \verb"Vite development server" s~\verb"hot module replacement", který zajišťuje okamžitou aktualizaci změn v~kódu. \verb"Vite" je nakonfigurován tak, aby proxy požadavky na koncový bod \verb"/api" přesměrovával na backend server běžící na portu 3001.
+
+Pro produkční nasazení je nutné:
+\begin{enumerate}
+    \item Sestavit frontend pomocí \texttt{npm run build}.
+    \item Nasadit statické soubory na webový server.
+    \item Spustit backend server pomocí \texttt{npm start}.
+    \item Nakonfigurovat routing, aby frontend komunikoval s~backend serverem.
+\end{enumerate}
+
+
+\section{Informační architektura webu}
+    Samotný web se skládá ze tří základních částí, které jsou uživatelem
+    procházeny lineárně v~sekvenci. První část je úvodní stránka, která
+    vysvětluje základní účel webu, problematiku blackoutu a proč je dobré se
+    na blackout připravit.Následuje proklik na samotný dotazník (část 2),
+    kde uživatel postupně v~sekvenci odpovídá na 16 otázek z~6 vybraných
+    oblastí.
+
+    \subsection{Informační architektura výsledného dokumentu}
+        Vygenerovaný dokument kopíruje dosavadní strukturu a posloupnost webu.
+        Nejprve poskytuje obecné informace a poté v~rámci konkrétních témat
+        reaguje na potřeby uživatele v~případě blackoutu (dle jeho preferencí,
+        které byly vyplněny v~dotazníku). Na konec dokument také odkazuje na
+        relevantní zdroje, ze kterých bylo čerpáno a nabízí uživateli kontrolní
+        přehled věcí, jenž je třeba pořídit / zajistit pro~situaci blackoutu.
+        Seznam je strukturován tak, aby si uživatel mohl dané položky odškrtávat
+        podle toho, zda je již má zajištěny. V~prostředí webu lze také pro lepší
+        přehlednost jednotlivé sekce dokumentu zavírat a rozevírat.
+    
+    \subsection{Pohled na výslednou práci z~perspektivy knowledge managementu}
+        Výstupem práce je znalostní systém, jehož účelem je transformace
+        expertních dat do podoby personalizované, akceschopné znalosti pro
+        běžného občana. Z pohledu znalostního managementu zde dochází k
+        zásadnímu procesu kontextualizace. V krizové situaci, jakou je blackout,
+        je jedinec vystaven vysoké kognitivní zátěži a informačnímu šumu. Systém
+        tento problém řeší tím, že skrze dotazník filtruje irelevantní informace
+        a doručuje pouze ty znalosti, které jsou pro konkrétního uživatele
+        kritické.
+        
+        Informační architektura webu je optimální pro přenos znalostí v
+        situacích vyžadujících jasnou strukturu a nízkou bariéru vstupu.
+        Dotazník nefunguje pouze jako nástroj pro sběr dat, ale také jako
+        nástroj pro externalizaci tacitních znalostí -- nutí uživatele uvědomit
+        si vlastní připravenost a identifikovat mezery ve svých vědomostech a
+        zdrojích ještě před vypuknutím krize. V~dotazníku je snadné se
+        orientovat a je zde také patrná logická návaznost otázek.
+        
+        Zásadním aspektem z pohledu KM je rovněž zajištění kontinuity a
+        dostupnosti znalosti. Schopnost systému vygenerovat dokument ve formátu
+        PDF pro tisk řeší kritický problém digitální křehkosti. V případě
+        blackoutu, kdy digitální systémy selhávají, dochází k transformaci
+        digitální informace zpět do analogové podoby, čímž je zaručeno uchování
+        znalosti v prostředí bez elektrické energie. Projekt tak pokrývá celý
+        životní cyklus znalosti: od jejího sběru a třídění přes personalizaci až
+        po její bezpečné uchování pro okamžik potřeby.
+        
+        Celkově lze práci hodnotit jako efektivní nástroj krizového managementu,
+        který úspěšně využívá principy informační architektury k posílení
+        odolnosti společnosti skrze cílenou distribuci expertních znalostí.
+
+\section{Výstupní dotazníkové šetření}
+    Výstupní dotazníkové šetření jsme použili jako závěrečnou kontrolu hotového řešení, bohužel však máme k dispozici odpovědi pouze od dvou respondentů, takže výsledky bereme jako orientační zpětnou vazbu, nikoliv jako reprezentativní statistický závěr. Cílem šetření nebylo provést rozsáhlý výzkum, ale rychle ověřit základní věci: zda je webový dotazník srozumitelný, jestli uživatelům dává praktickou hodnotu, a zda doporučení vedou alespoň k zamyšlení nebo konkrétní akci (např. doplnění zásob).
+    
+    Odpovědi naznačily, že generátor uživatelům pomáhá hlavně v tom, že poskytuje
+    užitečné informace a strukturované kroky. Respondenti uváděli, že se po použití cí-
+    tili připraveněji a klidněji. Současně se ukázalo, že část uživatelů po přečtení výstupu
+    podnikla nebo plánuje podniknout konkrétní kroky (např. doplnění zásob nebo pro-
+    myšlení krizového plánu). Šetření zároveň ukazuje prostor pro další zlepšení zejména
+    v ještě vyšší srozumitelnosti některých částí.
+
+\section{Šíření generátoru}
+    Při návrhu šíření jsme vycházeli z toho, že většina lidí se na blackout aktivně nepřipravuje dopředu a informace řeší až ve chvíli problému. Kromě online sdílení jsme proto zvolili i fyzickou propagaci formou letáku s QR kódem, který umožňuje okamžitý přístup k dotazníku bez nutnosti ručně zadávat adresu. Leták pracuje s krátkými otázkami, které mají vyvolat rychlou sebereflexi s jasnou výzvou k akci. QR kód je záměrně dominantní a dobře čitelný i z větší vzdálenosti.
+    
+    Distribuci jsme navrhli pro místa, kde se běžně pohybují různé typy domácností a kde jsou informační materiály přirozené: nástěnky v bytových domech, školy, knihovny, komunitní centra, čekárny, úřady nebo veřejné akce. Leták lze navíc snadno sdílet i digitálně (např. jako obrázek na sociálních sítích), což snižuje bariéry pro další šíření.
+
+
+\section{Možnosti rozšíření}
+    Projekt vznikl v rámci jednoho semestru, a proto jsme se soustředili na funkční jádro: dotazník pro domácnosti a personalizovaný výstup s doporučeními a checklisty. Níže uvádíme rozšíření, která dávají smysl jak obsahově, tak implementačně, a mohla by výrazně zvýšit dopad řešení.
+
+    \subsection{Další krizové skupiny}
+        Do budoucna lze generátor rozšířit i pro další skupiny, které mají při blackoutu odlišné potřeby a odpovědnosti. Školy řeší organizaci a bezpečnost dětí, složky IZS rychlé postupy a koordinaci, zdravotnictví a domácnosti se zdravotně závislými osobami otázku záložního napájení a dostupnosti péče, obce zase krizovou komunikaci a organizaci pomoci.
+
+        Implementačně se nabízí zavést hned na začátku volbu profilu (např. domácnost, škola, obec, IZS), která upraví sadu otázek i generovaný výstup. Zachoval by se princip krátkého dotazníku a personalizovaných kroků, ale s větší relevancí pro specifické situace.
+        
+    \subsection{Lokalizace podle regionu}
+        Dalším přínosným rozšířením je lokalizace podle místa bydliště. Uživatel by zadal obec, PSČ nebo kraj a výstup by se doplnil o místní informace: kontakty, krizová místa, způsob varování, doporučené frekvence rádia a případné regionální pokyny. Oproti obecné verzi by uživatel dostal konkrétnější kroky použitelné okamžitě (kam jít pro informace, na koho se obrátit, kde hledat pomoc nebo výdej vody), což zvyšuje důvěryhodnost i motivaci jednat.
+        
+        Implementačně by šlo o konfigurační vrstvu nebo databázi mapující region na relevantní zdroje, zatímco základní logika dotazníku by zůstala stejná.
+        
+\clearpage
+
+\section{Rozdělení práce}
+    \begin{itemize}
+        \item Martin Vacek - vedoucí, řízení projektu, dokumentace
+        \item Daniel Sibolerski - implementace, rešerše, brainstorming
+        \item Jan Gabriel Feřstek - implementace, rešerše, brainstorming
+        \item Jáchym Holeček - tvorba dotazníků, rešerše, brainstorming, myšlenková mapa
+        \item Eliška Hosteková - tvorba dotazníků, rešerše, brainstorming, myšlenková mapa
+        \item Jindřich Reichl - rešerše, brainstorming
+        \item Marek Ondriáš - rešerše, brainstorming
+        \item Martin Opelka - dokumentace, rešerše, brainstorming
+        \item Miroslav Brož - rešerše, brainstorming
+        \item Vadim Vladov - rešerše, brainstorming
+    \end{itemize}
+\clearpage
+\section{Závěr}
+Projekt se zaměřuje na problematiku dlouhodobého výpadku elektrického proudu (blackoutu) a na úroveň informovanosti obyvatelstva v takové krizové situaci. Jeho hlavním cílem je zvýšit připravenost lidí na tento typ mimořádné události a minimalizovat negativní dopady, které blackout může mít na každodenní život.
+
+Projekt využívá dotazníková šetření, jejichž prostřednictvím zjišťuje aktuální úroveň znalostí a připravenosti respondentů. Otázky se zaměřují například na chování při výpadku proudu, dostupnost základních zásob, znalost krizových postupů nebo orientaci v oficiálních informačních zdrojích.
+
+Na základě vyhodnocení odpovědí systém automaticky generuje cílené a relevantní informace, které jsou přizpůsobeny konkrétním potřebám jednotlivých uživatelů. Díky tomu respondenti získávají právě ty informace, které jim chybí nebo ve kterých mají největší mezery.
+    
+Závěrečná evaluace projektu naznačila dobrou kvalitu zpracování a celkovou užitečnost řešení, zejména z hlediska poskytování relevantních informací v krizových situacích. Zároveň však poukázala na prostor pro další zlepšení, především v oblasti srozumitelnosti a přehlednosti prezentovaných informací, aby byly ještě lépe pochopitelné pro širší spektrum uživatelů.
+
+Projekt je však již nyní navržen s ohledem na budoucí rozšiřitelnost. Jeho architektura umožňuje snadné doplnění nových funkcionalit, rozšíření obsahu o další krizové scénáře či úpravu informačních výstupů na základě zpětné vazby uživatelů. Díky tomu má projekt potenciál k dlouhodobému rozvoji a adaptaci.
+% Zdroje
+\newpage
+    \nocite{*}
+    \printbibliography[title={Zdroje}]
+
+\newpage
+\appendix
+\section{Letáček pro šíření generátoru}
+\label{pril:letacek}
+Následující strana obsahuje reklamní letáček sloužící pro distribuci, který je vhodný pro informování lidí ohledně tohoto generátoru.
+
+\includepdf{letacek.pdf}
+
+\end{document}
+

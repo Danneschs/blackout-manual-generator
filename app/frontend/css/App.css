@@ -1,0 +1,171 @@
+/* ===========================
+   APP LAYOUT & SHARED STYLES
+   =========================== */
+
+/* Main page wrapper */
+#uvod,
+.questionnaire-page,
+.results-page {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	padding: var(--spacing-xl) var(--spacing-lg);
+	animation: fadeIn 0.6s ease-out;
+}
+
+/* ===========================
+   CARDS & CONTAINERS
+   =========================== */
+.card {
+	background: var(--surface-color);
+	border-radius: var(--radius-lg);
+	padding: var(--spacing-lg);
+	box-shadow: var(--shadow-md);
+	transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+	border: 1px solid var(--border-color);
+}
+
+.card:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--shadow-lg);
+	border-color: var(--primary-color);
+}
+
+.info-card {
+	background: var(--surface-color);
+	border-radius: var(--radius-lg);
+	padding: var(--spacing-lg);
+	margin-bottom: var(--spacing-lg);
+	border: 1px solid var(--border-color);
+	box-shadow: var(--shadow-sm);
+	transition: all var(--transition-normal);
+	animation: slideIn 0.5s ease-out;
+}
+
+.info-card:hover {
+	border-color: var(--primary-color);
+	box-shadow: var(--shadow-md);
+	transform: translateY(-2px);
+}
+
+.info-card h3 {
+	color: var(--text-primary);
+	margin-bottom: var(--spacing-md);
+	position: relative;
+	padding-bottom: var(--spacing-sm);
+}
+
+.info-card h3::after {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 50px;
+	height: 3px;
+	background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+	border-radius: var(--radius-sm);
+}
+
+.info-card p {
+	line-height: 1.7;
+	color: var(--text-secondary);
+}
+
+/* ===========================
+   SECTIONS
+   =========================== */
+.hero-section {
+	text-align: center;
+	padding: var(--spacing-xl) 0;
+	margin-bottom: var(--spacing-xl);
+	position: relative;
+}
+
+.hero-section h1 {
+	font-size: 3.5rem;
+	background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	margin-bottom: var(--spacing-md);
+}
+
+.hero-section::after {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 100px;
+	height: 4px;
+	background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+	border-radius: var(--radius-sm);
+}
+
+.content-section {
+	max-width: 900px;
+	margin: 0 auto var(--spacing-xl);
+	width: 100%;
+}
+
+.cta-section {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: var(--spacing-xl) 0;
+	margin-top: auto;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+@media (max-width: 768px) {
+	#uvod,
+	.questionnaire-page,
+	.results-page {
+		padding: var(--spacing-lg) var(--spacing-md);
+	}
+
+	.info-card {
+		padding: var(--spacing-md);
+	}
+
+	.hero-section {
+		padding: var(--spacing-lg) 0;
+	}
+
+	.hero-section h1 {
+		font-size: 2.5rem;
+	}
+}
+
+/* ===========================
+   LOADING STATE
+   =========================== */
+.loading {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+	font-size: 1.25rem;
+	color: var(--primary-color);
+	animation: fadeIn 0.3s ease-out;
+}
+
+@media (max-width: 480px) {
+	h1 {
+		font-size: 2rem;
+	}
+
+	h2 {
+		font-size: 1.5rem;
+	}
+
+	h3 {
+		font-size: 1.25rem;
+	}
+
+	.hero-section h1 {
+		font-size: 2rem;
+	}
+}

@@ -1,0 +1,796 @@
+{
+	"sections": [
+		{
+			"id": 6000,
+			"title": "Zdroj energie",
+			"keywords": ["baterie", "powerbanka", "osvětlení", "blackout", "solární panel"],
+			"subsections": [
+				{
+					"id": 6001,
+					"default": true,
+					"title": "Zajištění energie a osvětlení v době blackoutu",
+					"text": [
+						"V případě výpadku elektrické energie je zajištění světla a základních informačních zdrojů zásadní pro bezpečnost a pohodlí.",
+						"Dbejte na to, aby všechny energetické zásoby byly správně skladované a ve snadném dosahu."
+					]
+				},
+				{
+					"id": 6002,
+					"default": false,
+					"title": "Zásoba baterií",
+					"text": [
+						"Je doporučeno mít dostatečné množství baterií pro všechna drobná zařízení.",
+						"Při výběru baterií volte různé velikosti (AA, AAA) a skladujte je v suchu."
+					]
+				},
+				{
+					"id": 6003,
+					"default": false,
+					"title": "Záložní zdroje energie",
+					"text": [
+						"Powerbanky s vysokou kapacitou dokáží udržet mobilní telefon, svítilnu nebo rádio v provozu po dlouhou dobu.",
+						"Solární panely nebo generátory mohou sloužit jako doplňkový zdroj, zvláště při delších výpadcích."
+					]
+				},
+				{
+					"id": 6004,
+					"default": false,
+					"title": "Nouzové osvětlení",
+					"text": [
+						"Čelovky, LED svítilny nebo svíčky jsou základním prostředkem pro orientaci po setmění.",
+						"U svíček je nutné dbát zvýšené opatrnosti kvůli požárnímu riziku."
+					]
+				}
+			],
+
+			"questions": [
+				{
+					"id": 1,
+					"context": "Představte si, že nastala tma. Sáhnete po baterce – nesvítí. Zkusíte zapnout rádio pro informace – ticho. V době blackoutu přestávají fungovat zásuvky a vy jste odkázáni jen na to, co máte v šuplíku. Pokud nemáte strategickou zásobu tužkových (AA) a mikrotužkových (AAA) baterií, stanou se z vašich přístrojů jen nefunkční těžítka. Nejde jen o to „mít baterky“, ale mít jich dost na to, abyste vydrželi svítit a poslouchat zprávy celý týden.",
+					"text": "Máte doma dostatečnou zásobu baterií na alespoň 7 dní?",
+					"answers": [
+						{ "text": "Ano.", "corSubsections": [] },
+						{ "text": "Ne.", "corSubsections": [6002] },
+						{ "text": "Nevím.", "corSubsections": [6002] }
+					]
+				},
+				{
+					"id": 2,
+					"text": "Máte k dispozici záložní zdroj energie (powerbanky, solární panel)?",
+					"context": "V momentě výpadku se váš mobilní telefon mění z běžné věci na kriticky důležitý nástroj pro přežití (svítilna, mapy, info). Jeho baterie ale mizí rychle. Bez nabitých powerbank o tuto výhodu přijdete během pár hodin. Otázka tedy zní: Dokážete svůj telefon oživit, i když zásuvky nefungují? Solární panel nebo generátor pak nejsou jen doplňkem, ale rozdílem mezi tím, zda budete „online“ dva dny, nebo dva týdny.",
+					"answers": [
+						{ "text": "Ano.", "corSubsections": [] },
+						{ "text": "Částečně.", "corSubsections": [6003] },
+						{ "text": "Ne.", "corSubsections": [6003] }
+					]
+				},
+				{
+					"id": 3,
+					"text": "Máte připravené nouzové zdroje světla?",
+					"context": "Absolutní tma v domě není jen nepříjemná, je nebezpečná – hrozí úrazy a zvyšuje se stres. Spoléhat se jen na svíčky (riziko požáru) nebo svítilnu v mobilu (vybíjí cennou baterii telefonu) je riskantní. Správná příprava znamená mít světlo, které vám uvolní ruce (čelovky) nebo osvětlí celou místnost (LED lucerny), abyste mohli bezpečně vařit, opravovat věci nebo jen v klidu přečkat noc.",
+					"answers": [
+						{ "text": "Ano.", "corSubsections": [] },
+						{ "text": "Ne.", "corSubsections": [6004] },
+						{ "text": "Plánuji pořídit.", "corSubsections": [6004] }
+					]
+				}
+			]
+		},
+		{
+			"id": 8000,
+			"title": "Zdroj zásob",
+			"keywords": [
+				"nouzové zásoby",
+				"potraviny",
+				"voda",
+				"krizová situace",
+				"skladování",
+				"rotace zásob",
+				"trvanlivost",
+				"FIFO"
+			],
+			"text": "",
+			"subsections": [
+				{
+					"id": 8001,
+					"default": false,
+					"title": "Zásoby pitné vody",
+					"text": [
+						"V případě krizové situace může dojít k narušení dodávek pitné vody z kohoutku. Podle oficiálních doporučení by každá domácnost měla mít připravenou zásobu balené pitné vody minimálně na 72 hodin.",
+						"Minimální doporučené množství vody je <strong>2 litry na osobu a den</strong> pouze na pití. Pro čtyřčlennou rodinu to znamená alespoň 24 litrů na tři dny. Je vhodné mít i dodatečnou rezervu 12 litrů na vaření a základní hygienu. Celkem tedy <strong>36 litrů pro čtyřčlennou rodinu na 72 hodin</strong>.",
+						"Pokud by bylo vyhlášeno nouzové zásobování pitnou vodou po vyhlášení krizového stavu, platí regulované množství: <strong>první dva dny 5 litrů na osobu a den</strong>, od třetího dne pak <strong>10–15 litrů na osobu a den</strong>. Voda bude vydávána řízeně z cisteren nebo jako balená voda na určených místech. K odběru je nutné si vzít doklad totožnosti s trvalým bydlištěm a čistou uzavíratelnou nádobu. Vodu z cisteren je nutné před konzumací převařit.",
+						"<strong>Skladování vody:</strong> Vodu skladujte v originálních uzavřených obalech na chladném, suchém a tmavém místě mimo dosah přímého slunečního záření. Pravidelně kontrolujte datum minimální trvanlivosti a rotujte zásoby podle metody FIFO (First In, First Out) – nejstarší lahve konzumujte jako první a nahraďte je novými."
+					]
+				},
+				{
+					"id": 8002,
+					"default": false,
+					"title": "Zásoby trvanlivých potravin",
+					"text": [
+						"Zatímco oficiální doporučení státu hovoří o zásobách na 72 hodin, odborníci na krizové situace doporučují mít doma potraviny minimálně na jeden týden, ideálně na dva týdny až měsíc. V případě rozsáhlejší krizové situace nemusí 72 hodin stačit.",
+						"<strong>Jaké potraviny skladovat?</strong> Do nouzových zásob patří trvanlivé potraviny, které nevyžadují chlazení ani dlouhou tepelnou úpravu. Vybírejte potraviny s vysokou nutriční a kalorickou hodnotou.",
+						"<ul><li><strong>Konzervy</strong> – maso, ryby (tuňák), fazole, zelenina, ovoce (trvanlivost až 4 roky)</li><li><strong>Suchá krmiva</strong> – rýže, těstoviny, pšenice, ovesné vločky, kukuřice, luštěniny (trvanlivost 1–20 let)</li><li><strong>Trvanlivé mléčné výrobky</strong> – UHT mléko, sušené mléko</li><li><strong>Sušené potraviny</strong> – sušené ovoce, sušené maso, instantní polévky</li><li><strong>Pečivo a cereálie</strong> – trvanlivé pečivo, sušenky, energetické tyčinky</li><li><strong>Sladkosti</strong> – med, džemy, čokoláda (zlepšuje náladu)</li><li><strong>Ostatní</strong> – cukr, sůl, oleje, koření, instantní káva</li></ul>",
+						"Vyhýbejte se potravinám s vysokým obsahem soli, které zvyšují potřebu příjmu tekutin. Nezapomeňte zohlednit speciální dietní potřeby členů domácnosti (bezlepková dieta, diabetes, alergie)."
+					]
+				},
+				{
+					"id": 8003,
+					"default": false,
+					"title": "Tepelná úprava bez elektřiny",
+					"text": [
+						"Při výpadku elektrické energie nebudete moci používat elektrický sporák nebo mikrovlnnou troubu. Pro přípravu teplého jídla je nutné mít alternativu.",
+						"Doporučené vybavení: <ul><li><strong>Plynový (campingový) vařič</strong> a náhradní kartuše</li><li><strong>Lihový vařič</strong> jako alternativu</li><li><strong>Zápalky nebo zapalovač</strong> ve vodotěsném obalu</li></ul>",
+						"Volte potraviny, které lze konzumovat i za studena (konzervy, energetické tyčinky), abyste minimalizovali závislost na tepelné úpravě."
+					]
+				},
+				{
+					"id": 8004,
+					"default": false,
+					"title": "Skladování a údržba zásob",
+					"text": [
+						"Správné skladování prodlužuje trvanlivost potravin a minimalizuje riziko znehodnocení. Ideální skladovací teplota je 10–20 °C, v suchu a temnu. Světlo urychluje oxidaci tuků a vlhkost podporuje plísně.",
+						"<strong>Kontrola spotřeby:</strong> Provádějte kontrolu každých 6 měsíců. Rozlišujte 'Spotřebujte do' (po datu nekonzumovat) a 'Minimální trvanlivost do' (po datu často bezpečné, ale s nižší kvalitou).",
+						"<strong>Metoda FIFO (First In, First Out):</strong> Zajišťuje, že nejstarší potraviny spotřebujete jako první. Nové nákupy dávejte dozadu, starší dopředu. Potraviny blízké expiraci zařaďte do běžné spotřeby a nahraďte novými.",
+						"<strong>Inventární seznam:</strong> Veďte si papírový nebo digitální seznam zásob pro lepší přehled a plánování nákupů."
+					]
+				},
+				{
+					"id": 8005,
+					"default": false,
+					"title": "Léky a zdravotnické potřeby",
+					"text": [
+						"V krizové situaci nemusí být lékárny dostupné. Je důležité mít zásobu pravidelně užívaných léků (chronická onemocnění) minimálně na 7 dní, ideálně na 3–6 měsíců.",
+						"Mějte připravený seznam diagnóz a léků s dávkováním. Kromě léků na předpis mějte i zásobu volně prodejných léků proti bolesti, horečce a průjmu.",
+						"<strong>Domácí lékárnička:</strong> Měla by obsahovat obvazy, náplasti, dezinfekci, rukavice, škrtidlo, záchranářskou deku, teploměr a nůžky. Nepoužitelné léky odevzdávejte pouze do lékárny."
+					]
+				},
+				{
+					"id": 8006,
+					"default": false,
+					"title": "Zásoby pro domácí mazlíčky",
+					"text": [
+						"Pokud máte doma zvíře, nezapomeňte na jeho potřeby. Připravte si zásobu suchého krmiva a konzerv minimálně na týden.",
+						"Nezapomeňte zahrnout zvířata do výpočtu zásob vody. Pokud zvíře užívá léky, mějte dostatečnou rezervu. Pro případ evakuace mějte připravenou přepravku, vodítko, náhubek a očkovací průkaz."
+					]
+				},
+				{
+					"id": 8007,
+					"default": false,
+					"title": "Doplňkové vybavení",
+					"text": [
+						"Pro efektivní využití zásob mějte připravený <strong>manuální otvírák na konzervy</strong>, multifunkční nůž a jednorázové nádobí (šetří vodu na mytí).",
+						"Pro chlazení potravin při výpadku lednice mějte namražené chladicí vložky nebo využívejte vakuování potravin. V zimě lze krátkodobě využít venkovní prostory."
+					]
+				}
+			],
+			"questions": [
+				{
+					"id": 1,
+					"context": "Pomůže nám to určit, zda potřebujete kompletní seznam základních zásob pro přežití, nebo zda už zásoby máte a zajímají vás spíše pokročilé techniky jejich správy.",
+					"text": "Jak podrobně chcete řešit přípravu domácích zásob?",
+					"answers": [
+						{
+							"text": "Chci kompletního průvodce (voda, jídlo, léky, vybavení).",
+							"corSubsections": [8001, 8002, 8004, 8005, 8007]
+						},
+						{
+							"text": "Mám již základní zásoby, zajímá mě jen správné skladování a údržba.",
+							"corSubsections": [8004]
+						}
+					]
+				},
+				{
+					"id": 2,
+					"context": "Při blackoutu nefungují elektrické varné desky. Pokud nemáte plynový sporák nebo kamna, musíte zajistit náhradní zdroj tepla pro přípravu jídla a převaření vody.",
+					"text": "Vaříte doma výhradně na elektřině (indukce, sklokeramika)?",
+					"answers": [
+						{
+							"text": "Ano, potřebuji vyřešit náhradní způsob vaření.",
+							"corSubsections": [8003]
+						},
+						{
+							"text": "Ne, mám plynový sporák nebo kamna.",
+							"corSubsections": []
+						}
+					]
+				},
+				{
+					"id": 3,
+					"context": "Zvířata mají specifické potřeby na vodu a krmivo, které se do běžných lidských zásob nepočítají. Je nutné je plánovat odděleně, aby nedošlo k vyčerpání zásob pro rodinu.",
+					"text": "Máte v domácnosti domácí mazlíčky (psa, kočku...)?",
+					"answers": [
+						{
+							"text": "Ano.",
+							"corSubsections": [8006]
+						},
+						{
+							"text": "Ne.",
+							"corSubsections": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 7000,
+			"title": "Komunikace",
+			"keywords": [
+				"rádio",
+				"mobilní sítě",
+				"vysílačky",
+				"srazové místo",
+				"offline mapy",
+				"informační hygiena",
+				"powerbanka",
+				"solární nabíječka"
+			],
+			"subsections": [
+				{
+					"id": 7001,
+					"default": false,
+					"title": "Kolaps mobilních sítí a prioritní komunikace",
+					"text": [
+						"Při rozsáhlém blackoutu dojde k postupnému, ale rychlému výpadku komunikačních sítí. Základnové stanice mobilních operátorů (BTS) jsou zálohovány bateriemi, které udrží provoz obvykle jen 2 až 4 hodiny.",
+						"Ještě před úplným vybitím dojde k tzv. zahlcení sítě. Telefonujte pouze v nezbytných případech – pomůžete tím zachovat provoz sítě pro složky integrovaného záchranného systému (IZS).",
+						"Strategie komunikace v prvních hodinách: Nevolejte, pište SMS: SMS zprávy využívají signalizační kanály a mají vyšší šanci na doručení. Zpráva může dorazit i s několikahodinovým zpožděním. Zapněte 2G/3G síť: Pokud to váš telefon umožňuje, přepněte ručně ze 4G/5G/LTE na starší sítě (2G/GSM). Ty bývají méně vytížené. Tísňová volání: Pokud telefon hlásí 'Pouze tísňová volání', znamená to, že se i bez sítě vašeho operátora dovoláte na linku 112."
+					]
+				},
+				{
+					"id": 7002,
+					"default": false,
+					"title": "Rádio: Hlavní informační kanál",
+					"text": [
+						"Jakmile vypadnou mobilní sítě a internet, nastává 'informační vakuum'. Jediným zdrojem ověřených informací od státu a složek IZS zůstává rádiové vysílání. Veřejnoprávní rozhlas (Český rozhlas - Radiožurnál) má zákonnou povinnost informovat obyvatelstvo v krizových situacích.",
+						"Doporučené vybavení: Analogové FM/AM rádio. Malé tranzistorové rádio na tužkové baterie je nejspolehlivější. Pořiďte si rádio na baterie, solární energii nebo kliku (dynamo). Digitální rádio (DAB+) má často vyšší spotřebu.Rádio v autě: Vynikající alternativa. Frekvence: Zjistěte si předem frekvence pro váš kraj. Celoplošné stanice na VKV/FM budou vysílat nouzové pokyny."
+					]
+				},
+				{
+					"id": 7003,
+					"default": false,
+					"title": "Rodinný a komunitní analogový plán",
+					"text": [
+						"V digitální době si nepamatujeme telefonní čísla. Každá rodina musí mít proto předem dohodnutý 'Analogový protokol'.",
+						"Srazová místa (Meeting Points): Určete si tři úrovně srazových míst pro případ, že se nebudete moci vrátit domů: 1. Přímo u domu. 2. V blízkém okolí (park, škola). 3. Mimo město/čtvrť (u příbuzných).",
+						"Kontaktní uzel (Out-of-Area Contact): Domluvte si jednoho příbuzného či přítele ve vzdáleném městě jako 'kontaktní bod', přes kterého si budete předávat zprávy, pokud u něj sítě fungují.",
+						"Zanechávání zpráv: Pokud opouštíte domov, zanechte lístek na smluveném místě (poštovní schránka, pod rohožkou) s informací: KDO, KAM jde, KDY odešel a KDY se vrátí.",
+						"Sousedská signalizace: Dohodněte si se sousedy systém vizuálních signálů – například barevný papír v okně pro označení, že je vše v pořádku, nebo červený jako žádost o pomoc."
+					]
+				},
+				{
+					"id": 7004,
+					"default": false,
+					"title": "Alternativní a lokální komunikace",
+					"text": [
+						"Pro komunikaci na krátké vzdálenosti lze využít technologie nezávislé na operátorech:",
+						"Vysílačky (PMR 446 / CB Rádio): Volně prodejné PMR vysílačky mají dosah 0,5–2 km v zástavbě a jsou ideální pro koordinaci rodiny nebo sousedské hlídky. CB rádio má větší dosah, ale vyžaduje větší anténu a zdroj 12V (autobaterie).",
+						"Offline aplikace a Mesh sítě: Použijte aplikace s přímým spojením mezi telefony (např. Briar, Bridgefy, FireChat), které fungují přes Bluetooth a Wi-Fi Direct i bez internetu. Pokud více zařízení zapne Bluetooth, vytvoří se automaticky síť (**Bluetooth Mesh**), která přenáší zprávy.",
+						"Vizuální a zvuková signalizace: Využijte jednoduché signály. Zvuk píšťalky se nese dál než křik. Mezinárodní nouzový signál je 3x krátce zapískat. Použijte výkonnou baterku pro světelnou signalizaci v noci (např. kód SOS)."
+					]
+				},
+				{
+					"id": 7005,
+					"default": false,
+					"title": "Offline data a informační hygiena",
+					"text": [
+						"Váš smartphone je užitečný nástroj i bez signálu, pokud jste se připravili.",
+						"Offline mapové podklady: Stáhněte si offline mapy do mobilu (např. Mapy.cz, Google Maps) pro případ nutnosti přesunu. V krizové situaci jsou papírové nebo offline mapy klíčové.",
+						"Dokumenty a manuály: Mějte v telefonu (v zabezpečené složce) nafocené kopie občanských průkazů, pasů, pojistných smluv a krizové manuály ve formátu PDF.",
+						"Oficiální zdroje: Pokud je internet dočasně funkční, využívejte k přístupu k ověřeným a oficiálním informacím veřejnoprávní média a oficiální aplikace a weby (Munipolis, krizové portály (např. 72h.gov.cz), aplikace Záchranka).",
+						"Ověřování informací: Ověřujte informace – kdo je zveřejnil a jak jsou podány. Nepřeposílejte neověřené zprávy, fámy nebo hoaxy – mohou vyvolat paniku a ztížit práci záchranných složek. Pro lepší orientaci v problematice ověřování informací si projděte tento web: https://home.zcu.cz/~vaproch/ZIM/"
+					]
+				},
+				{
+					"id": 7006,
+					"default": false,
+					"title": "Management energie, baterie a nabíjení",
+					"text": [
+						"Udržet komunikační prostředky nabité bude bez sítě náročné. S energií je nutné zacházet velmi úsporně.",
+						"Záložní zdroje pro mobil: Mějte připravené alespoň dvě powerbanky s kapacitou minimálně 20 000 mAh nebo solární nabíječku. Udržujte je plně nabité. Notebooky lze také využít jako velkou powerbanku pro dobití telefonu.",
+						"Zásoba baterií: Připravte si zásobu alkalických nebo dobíjecích baterií (AA, AAA) pro rádio a svítilny. Pořiďte si i nabíjecí akumulátory s dlouhou životností. ",
+						"Úspora baterie telefonu:Přepněte telefon do režimu Letadlo, pokud není signál. Zapínejte ho jen v dohodnutých časových oknech pro kontrolu SMS. Vypněte nepotřebné aplikace a funkce (Wi-Fi, Bluetooth, GPS).Používejte tmavé režimy (dark mode) a snižte jas displeje.",
+						"Alternativní nabíjení: Využijte 12V zásuvku v automobilu (s opatrností, abyste nevybili startovací baterii). Pro delší výpadky jsou vhodné solární panely nebo ruční dynama.",
+						"Kontrola: Pravidelně (minimálně jednou za půl roku) kontrolujte stav vybavení a funkčnost zařízení, nabíječky a powerbanky."
+					]
+				}
+			],
+			"questions": [
+				{
+					"id": 1,
+					"context": "Představte si, že mobilní sítě přestaly fungovat a nemůžete se dovolat ani poslat zprávu. V takové chvíli rozhoduje, zda máte s rodinou a sousedy předem domluvený systém – srazová místa, vizuální signály nebo kontaktní osobu mimo oblast. Pokud nic takového nemáte, může být návrat k sobě nebo předání zpráv velmi obtížné.",
+					"text": "Máte dohodnuté 'analogové' postupy s rodinou a sousedy pro případ, že nefungují telefony?",
+					"answers": [
+						{
+							"text": "Ano, máme plán, zajímá mě technické vybavení a energie.",
+							"corSubsections": [7002, 7006]
+						},
+						{
+							"text": "Ne, potřebujeme vytvořit rodinný a komunitní plán.",
+							"corSubsections": [7001, 7003, 7004]
+						}
+					]
+				},
+				{
+					"id": 2,
+					"text": "Jak jste připraveni na získávání a ověřování informací bez internetu?",
+					"context": "Při výpadku mobilních dat a internetu nastává informační vakuum. Pokud nemáte rádio ani offline mapy, spoléháte jen na to, že mobilní data budou fungovat – což je velmi nejisté. Naopak, pokud máte rádio, mapy a víte, jak ověřovat zprávy, dokážete se lépe orientovat a vyhnout se panice způsobené fámami či hoaxy.",
+					"answers": [
+						{
+							"text": "Spoléhám jen na mobilní data (nemám rádio, offline mapy ani zdroje).",
+							"corSubsections": [7001, 7002, 7005]
+						},
+						{
+							"text": "Mám rádio a mapy, ale chci se zaměřit na ověřování informací a mobilní data.",
+							"corSubsections": [7005]
+						}
+					]
+				},
+				{
+					"id": 3,
+					"text": "Máte vyřešené záložní zdroje energie pro veškerou komunikační techniku?",
+					"context": "Bez elektřiny se rychle vybije telefon, vysílačka i rádio. Pokud nemáte powerbanky ani zásobu baterií, ztratíte možnost komunikace i přístupu k informacím během pár hodin. Naopak, pokud máte solární nabíječku nebo více powerbank, jde spíše o to, jak energii co nejdéle šetřit – například vypínáním telefonu mimo domluvené časy.",
+					"answers": [
+						{
+							"text": "Mám powerbanky / solární nabíječku, ale chci maximalizovat úsporu energie",
+							"corSubsections": [7006, 7001]
+						},
+						{
+							"text": "Nemám dostatečné zásoby baterií ani powerbanky.",
+							"corSubsections": [7006, 7002]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 3000,
+			"title": "Mobilita",
+			"keywords": ["pohyb", "bezpečnost", "doprava", "automobil", "offline komunikace"],
+			"subsections": [
+				{
+					"id": 3001,
+					"default": false,
+					"title": "Obecná doporučení",
+					"text": [
+						"Pohyb během výpadku elektřiny může být nebezpečný.",
+						"Nefunkční světelné značení křižovatek a veřejné osvětlení zvyšují riziko na silnicích a cestách, proto omezte pohyb na minimum.",
+						"V případě nutnosti cestování během výpadku elektřiny dbejte zvýšené opatrnosti a ideálně si trasy plánujte.",
+						"Důležité je také sledovat případné překážky na cestách."
+					]
+				},
+				{
+					"id": 3002,
+					"default": false,
+					"title": "Pěší mobilita",
+					"text": [
+						"Když musíte vyjít ven pěšky, počítejte s komplikacemi způsobenými výpadkem, hlavně z hlediska viditelnosti.",
+						"Auta jedoucí po silnicích vás mohou kvůli neosvětleným ulicím hůře vidět než obvykle.",
+						"Proto je vhodné mít na sobě reflexní prvky a s sebou baterku.",
+						"Obecně platí, že vycházení přes den je mnohem bezpečnější než v noci."
+					]
+				},
+				{
+					"id": 3003,
+					"default": false,
+					"title": "Automobilová mobilita",
+					"text": [
+						"Řízení během výpadku elektřiny může být rizikové, snižte rychlost a dbejte zvýšené pozornosti.",
+						"Dávejte pozor na nefunkční semafory a chaotický provoz.",
+						"Na cestách se mohou objevit různé překážky, na které je důležité brát zřetel. Dobré je mít auto před blackoutem připravené (kanystry paliva, nabitá baterie, dobrý mechanický stav).",
+						"Řiďte defenzivně a ekonomicky, snažte se mít co nejnižší možnou spotřebu paliva."
+					]
+				},
+				{
+					"id": 3004,
+					"default": false,
+					"title": "Alternativní mobilita",
+					"text": [
+						"Při výpadku elektřiny mohou dobře posloužit kola a koloběžky, včetně elektrických verzí, hlavně na krátké a známé trasy.",
+						"Dbejte na viditelnost (reflexní prvky, světla) a dobrý technický stav. U elektrických variant mějte baterii nabitou.",
+						"Během jízdy buďte pozorní a vyhýbejte se rušným křižovatkám."
+					]
+				},
+				{
+					"id": 3005,
+					"default": false,
+					"title": "Plánování a orientace",
+					"text": [
+						"Před výpadkem je vhodné stanovit si bezpečné trasy a nouzové body setkání.",
+						"V případě výpadku signálu lze využít offline mapy, navigace nebo obyčejné tištěné mapy."
+					]
+				},
+				{
+					"id": 3006,
+					"default": false,
+					"title": "Doporučení pro skupiny",
+					"text": [
+						"Pokud se pohybuje skupina, je klíčová spolupráce a vzájemná podpora, dbejte na to, aby skupina zůstala pohromadě a zachovala klid v náročných situacích.",
+						"Doporučuje se také předem stanovit bezpečná místa setkání pro případ, že by se skupina rozdělovala.",
+						"Pokud je to možné, vytiskněte si papírové mapy."
+					]
+				},
+				{
+					"id": 3007,
+					"default": false,
+					"title": "Omezená pohyblivost",
+					"text": [
+						"Pokud v domácnosti žije někdo imobilní, je nutné mít připravený plán, jak zajistit bezpečný pohyb během výpadku elektřiny.",
+						"Pokud víte o člověku s takovým omezením, který žije sám, navštivte ho co nejdříve a ujistěte se, že má možnost kdykoli si zavolat pomoc.",
+						"V domě je vhodné odstranit překážky, o které by se mohl zranit, a při přesunu po schodech si vždy přivolejte asistenci, pokud to situace umožňuje."
+					]
+				}
+			],
+			"questions": [
+				{
+					"id": 1,
+					"text": "Jste vlastníkem automobilu/motocyklu?",
+					"context": "Během výpadku elektřiny bude veřejná doprava omezena nebo nebude fungovat vůbec. Zjišťujeme, jaké možnosti osobní přepravy máte k dispozici.",
+					"answers": [
+						{
+							"text": "Ano.",
+							"corSubsections": [3003]
+						},
+						{
+							"text": "Ne.",
+							"corSubsections": []
+						}
+					]
+				},
+				{
+					"id": 2,
+					"text": "Máte ve vaší domácnosti, či znáte, osobu se sníženou schopností pohybu?",
+					"context": "Osoby potřebující k pohybu invalidní vozík nebo výtah jsou bez elektřiny velmi limitovaní. Pokud navíc žijí sami, je pro ně problematické si obstarat i základní životní potřeby.",
+					"answers": [
+						{
+							"text": "Ano.",
+							"corSubsections": [3007]
+						},
+						{
+							"text": "Ne.",
+							"corSubsections": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 4000,
+			"title": "Domácnost",
+			"keywords": [
+				"domácnost",
+				"bezpečnost",
+				"doklady",
+				"hygiena",
+				"vybavení",
+				"údržba",
+				"blackout",
+				"teplo",
+				"odpad",
+				"peníze"
+			],
+			"text": "",
+			"subsections": [
+				{
+					"id": 4001,
+					"default": true,
+					"title": "Obecná doporučení pro fungování domácnosti během výpadku elektřiny",
+					"text": [
+						"Během výpadku elektřiny je domácnost vaším hlavním útočištěm. Je důležité udržet bezpečí, základní hygienu a komfort, minimalizovat riziko úrazů a ochránit zdraví členů domácnosti.",
+						"Připravte si plán činností, nouzové vybavení a stanovte pravidla pro každodenní činnosti.",
+						"Mějte u sebe osobní doklady (občanský průkaz, řidičský průkaz, rodný list, …) a hotovost, která by vystačila minimálně na měsíc běžného života."
+					]
+				},
+				{
+					"id": 4002,
+					"default": false,
+					"title": "Bezpečné prostředí",
+					"text": [
+						"Zajistěte bezpečnostní zóny, kde nebude hrozit úraz ve tmě, například pomocí svítilen, lamp nebo reflexních prvků.",
+						"Odstraňte z chodeb, schodů a míst pohybu překážky, kabely a volně ležící předměty, které mohou vést k úrazům.",
+						"Zkontrolujte detektory kouře, plynu a požární hlásiče a zajistěte, aby měly funkční baterie i náhradní zásobu.",
+						"Mějte připravené hasicí prostředky a ujistěte se, že členové domácnosti vědí, jak je používat."
+					]
+				},
+				{
+					"id": 4003,
+					"default": false,
+					"title": "Zabezpečení domu",
+					"text": [
+						"Při dlouhodobých výpadcích elektřiny se v některých zemích v minulosti objevily případy rabování, protože bezpečnostní složky byly přetížené. Přesto je důležité zachovat klid a postupovat rozumně.",
+						"Zajistěte mechanické zabezpečení všech vstupů do domácnosti a ověřte, že je možné je bezpečně otevírat i bez elektřiny.",
+						"Mějte v domácnosti předměty pro případnou obranu. V některých domácnostech mohou být k dispozici prostředky k obraně. Je zásadní dbát na bezpečnost, jasná pravidla jejich používání a vědomí, že neúmyslné zranění člena domácnosti je často pravděpodobnější než skutečné setkání s narušitelem."
+					]
+				},
+				{
+					"id": 4004,
+					"default": false,
+					"title": "Hygiena a odpad",
+					"text": [
+						"Udržujte čistotu rukou a povrchů – použijte dezinfekci a vlhčené utěrky, pokud není voda k dispozici. Připravte si zásobu toaletního papíru a hygienických potřeb na minimálně 5 dní. Zajistěte bezpečné skladování a odkládání odpadu – zabráníte zápachu a škůdcům.",
+						"Pokud je přerušena kanalizace nebo voda, připravte náhradní možnosti (kyblíky, uzavíratelné nádoby)."
+					]
+				},
+				{
+					"id": 4005,
+					"default": false,
+					"title": "Teplo a údržba domácnosti",
+					"text": [
+						"Připravte si baterky, čelovky, svíčky a lampy na baterie nebo na petrolej.",
+						"Zajistěte teplé přikrývky, spacáky a vhodné oblečení pro každého člena domácnosti.",
+						"Pro krátkodobé vytápění použijte bezpečné zdroje (např. plynové nebo lihové kamínky) – nikdy nepoužívejte otevřený oheň v uzavřených prostorách bez větrání.",
+						"Minimalizujte používání elektrických zařízení – šetřete zásoby energie z alternativních zdrojů (solární panely, powerbanky).",
+						"Pravidelně kontrolujte stav vody, potravin a léků.",
+						"Udržujte pořádek – zamezíte riziku úrazů a ztrátě zásob.",
+						"Pokud máte domácí zvířata, zajistěte jim přístup k potravě, vodě a bezpečnému prostoru.",
+						"Po výpadku elektřiny okamžitě vypněte a odpojte ze zásuvek energeticky náročné spotřebiče (pračka, sušička, trouba, varná konvice, počítače).",
+						"Nechte zapojené pouze osvětlení a nezbytné malé spotřebiče.",
+						"Po obnovení dodávek elektřiny zapínejte spotřebiče postupně, s odstupem několika minut.",
+						"Sledujte, zda nedochází k přetížení jističů nebo kolísání napětí."
+					]
+				}
+			],
+			"questions": [
+				{
+					"id": 1,
+					"text": "Chcete vědět, jak v případě blackoutu zabezpečit svou domácnost?",
+					"context": "Při výpadku elektřiny nefungují alarmy, elektronické zámky ani veřejné osvětlení. Riziko krádeží a nehod roste, hlavně v noci a ve městech. Otázka zjišťuje, zda domácnost ví, jak se na tuto situaci připravit.",
+					"answers": [
+						{
+							"text": "Ano, chci vědět jak zabezpečit domácnost.",
+							"corSubsections": [4002, 4003]
+						},
+						{
+							"text": "Ne, tuto informaci nepotřebuji.",
+							"corSubsections": []
+						}
+					]
+				},
+				{
+					"id": 2,
+					"text": "Víte jak se změní nakládání s odpady a udržování hygieny v domácnosti?",
+					"context": "Bez elektřiny mohou přestat fungovat vodárny, kanalizace nebo svoz odpadu. To má přímý dopad na hygienu, zdraví a prevenci nemocí. Ptáme se, zda domácnost počítá s těmito omezeními.",
+					"answers": [
+						{
+							"text": "Ano, zajistili jsme hygienu a odpad.",
+							"corSubsections": []
+						},
+						{
+							"text": "Ne, tuto informaci ještě nemáme.",
+							"corSubsections": [4004]
+						}
+					]
+				},
+				{
+					"id": 3,
+					"text": "Máte alternativní zdroje tepla a světla?",
+					"context": "Při blackoutu nefunguje vytápění, osvětlení ani vaření závislé na elektřině. Nedostatek tepla a světla je jeden z nejvážnějších problémů, zejména v zimě a pro zranitelné osoby. Otázka zjišťuje základní úroveň připravenosti domácnosti.",
+					"answers": [
+						{
+							"text": "Ano, máme připravené zdroje tepla a světla.",
+							"corSubsections": []
+						},
+						{
+							"text": "Ne, ještě nemáme.",
+							"corSubsections": [4005]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 5000,
+			"title": "Zdravotní stav a první pomoc",
+			"keywords": ["blackout", "zdraví", "léky", "první pomoc", "resuscitace"],
+			"text": "",
+			"subsections": [
+				{
+					"id": 5001,
+					"default": true,
+					"title": "Zdravotní péči během blackoutu",
+					"text": [
+						"Při blackoutu může být omezen přístup ke zdravotní péči, lékárnám i komunikaci se záchrannými složkami. Udržujte klid, jednejte racionálně a chraňte sebe i ostatní. Mějte připravenou domácí lékárničku, seznam pravidelně užívaných léků a kontakty na lékaře. Pokud jste chronicky nemocní, informujte rodinu nebo sousedy o svém stavu a o tom, kde uchováváte své léky."
+					]
+				},
+				{
+					"id": 5002,
+					"default": true,
+					"title": "Domácí lékárnička",
+					"text": [
+						"Zásobte se léky alespoň na jeden týden. Lékárnička by měla obsahovat: pravidelně užívané léky, léky proti bolesti a horečce, prostředky na zastavení průjmu, dezinfekci na rány i ruce, obvazy a náplasti, jednorázové rukavice, škrtidlo, záchranářskou fólii, respirátory, teploměr, pinzetu a nůžky. Léky skladujte v suchu a chladu. U léků citlivých na teplotu (např. inzulin) používejte chladicí boxy s výměnnými vložkami, které vydrží chladit 12–24 hodin podle typu. Uchovávejte je v nejchladnější části domácnosti (sklep, stín). Nikdy tyto léky nepokládejte k přímému ledu."
+					]
+				},
+				{
+					"id": 5003,
+					"default": true,
+					"title": "První pomoc při bezvědomí",
+					"text": [
+						"Pokud někdo nejeví známky života, oslovte ho a zatřeste rameny. Nereaguje-li, zakloňte mu hlavu, přizvedněte bradu a zkontrolujte dýchání. Pokud nedýchá, <strong>volejte linku 155</strong> a začněte stlačovat hrudník <strong>100–120krát</strong> za minutu do hloubky <strong>5–6 cm</strong>. Pokračujte až do příjezdu pomoci nebo podle instrukcí zdravotníka. Pokud je dostupný automatizovaný externí defibrilátor (AED), použijte ho dle hlasových pokynů přístroje."
+					]
+				},
+				{
+					"id": 5004,
+					"default": true,
+					"title": "Zastavení krvácení",
+					"text": [
+						"Použijte rukavice a pevně přitiskněte čistý obvaz nebo látku přímo na ránu. Pokud krvácení nepřestává, použijte škrtidlo – vždy nad ránu směrem k srdci, nikdy ne na kloub. Zaznamenejte čas jeho přiložení. Ránu chraňte před kontaminací a udržujte zraněného v teple."
+					]
+				},
+				{
+					"id": 5005,
+					"default": true,
+					"title": "Prevence zdravotních komplikací",
+					"text": [
+						"Udržujte pitný režim a základní hygienu i v omezených podmínkách. Zabráníte tak přehřátí, dehydrataci nebo střevním potížím. Dbejte na dostatek spánku a minimalizujte stres. Při psychických potížích pomáhá dechové cvičení, komunikace s blízkými nebo krátká fyzická aktivita."
+					]
+				},
+				{
+					"id": 5006,
+					"default": false,
+					"title": "Osoby závislé na elektrických zdravotnických přístrojích",
+					"text": [
+						"Osoby závislé na elektrických zdravotnických přístrojích (např. oxygenátor, domácí ventilátor, CPAP, inzulinová pumpa) patří při blackoutu mezi nejohroženější. Klíčové je mít připravený plán: vědět, jak dlouho přístroj vydrží na baterii, jak jej bezpečně připojit k záložnímu zdroji a kam pacienta případně evakuovat. Přístroj i jeho napájecí zdroj by měly být pravidelně testovány a označeny. Pokud má přístroj úsporný nebo „low-power“ režim, aktivujte jej a odpojte všechny nedůležité funkce, čímž minimalizujete rychlé vybití baterie."
+					]
+				},
+				{
+					"id": 5007,
+					"default": false,
+					"title": "Co má vědět pacient",
+					"text": [
+						"Pacient by měl znát základní ovládání svého přístroje, vědět, jak jej vypnout, restartovat nebo přepnout na bateriové napájení. Doporučuje se mít po ruce i jednoduchý písemný návod s kontakty na lékaře, servis a blízké osoby. Pokud hrozí delší výpadek, pacient by měl být včas přemístěn k rodině nebo do zařízení, které má zajištěné náhradní zdroje energie."
+					]
+				},
+				{
+					"id": 5008,
+					"default": false,
+					"title": "Co má dělat rodina nebo pečující osoba",
+					"text": [
+						"Blízcí by měli vědět, jak dlouho přístroj funguje bez proudu a jak bezpečně připojit náhradní zdroj (např. UPS, powerstation nebo generátor). Při použití elektrocentrály ji umístěte ven, mimo okna, kvůli riziku otravy CO. Je vhodné mít přístupný náhradní kyslíkový zdroj nebo ruční pomůcky dle pokynů lékaře. Pokud přístroj přestane fungovat a pacient je v ohrožení života (nedýchá, ztrácí vědomí), je nutné zahájit první pomoc a kontaktovat linku 155."
+					]
+				},
+				{
+					"id": 5009,
+					"default": false,
+					"title": "Registrace a komunitní podpora",
+					"text": [
+						"Zaregistrujte se (nebo dotyčnou osobu) u místního distributora energie či obce jako osobu závislou na zdravotnickém přístroji — některé sítě poskytují prioritu obnovení dodávky. Domluvte si také místní buddy systém, kdy soused nebo rodina v průběhu výpadku kontrolují stav a pomohou s evakuací."
+					]
+				},
+				{
+					"id": 5010,
+					"default": false,
+					"title": "Elektrický vozík",
+					"text": [
+						"Zkontrolujte stav baterií vozíku, jejich dobití a funkčnost. Mějte dostupnou nabíječku a pokud možno záložní baterii nebo přenosnou nabíjecí stanici. Připravte si také mechanický nebo ruční vozík pro případ výpadku.",
+						"Omezte jízdu na minimum a zůstaňte, pokud možno, poblíž domova nebo místa s možností bezpečného dobití. Pohybujte se po známých trasách, vyhýbejte se nerovnostem a neosvětleným místům. Mějte s sebou baterku a reflexní prvky.",
+						"Rodina nebo pečující by měli znát ovládání vozíku a způsob přepnutí do manuálního režimu. Pokud dojde ke ztrátě napájení, přesuňte uživatele do bezpečí, ideálně tam, kde lze vozík dobít nebo vyměnit baterii. V případě evakuace zajistěte, aby byl vozík označen jménem a kontaktem uživatele."
+					]
+				}
+			],
+
+			"questions": [
+				{
+					"id": 1,
+					"context": "Při výpadku elektřiny je důležité myslet na osoby, které jsou závislé na zdravotnických přístrojích napájených elektřinou. Tyto přístroje mohou zahrnovat například oxygenátory, ventilátory, inzulinové pumpy nebo CPAP přístroje pro spánkovou apnoi.",
+					"text": "Používáte vy nebo někdo ve vašem okolí zdravotní elektrický přístroj?",
+					"answers": [
+						{ "text": "Ano.", "corSubsections": [5006, 5007, 5008, 5009] },
+						{ "text": "Ne.", "corSubsections": [] }
+					]
+				},
+				{
+					"id": 2,
+					"context": "Při výpadku elektřiny je nutné zohlednit i osoby používající elektrický vozíček, protože je závislý na pravidelném nabíjení a bez elektřiny může být omezen jejich pohyb.",
+					"text": "Používáte vy nebo někdo ve vašem okolí elektrický vozíček?",
+					"answers": [
+						{ "text": "Ano.", "corSubsections": [5010] },
+						{ "text": "Ne.", "corSubsections": [] }
+					]
+				}
+			]
+		},
+		{
+			"id": 100000,
+			"title": "Použité zdroje a reference",
+			"keywords": ["zdroje"],
+			"printable": false,
+			"subsections": [
+				{
+					"id": 100010,
+					"default": true,
+					"title": "Zdroje",
+					"text": [
+						"<ul><li>Georgetta. (n.d.). Blackout Survival Guide. Scribd. <a href=\"https://www.scribd.com/document/184591511/Blackout-Survival-Guide\" target=\"_blank\">https://www.scribd.com/document/184591511/Blackout-Survival-Guide</a></li><li>Handbook in case of emergency or war. (n.d.). <a href=\"https://livewell.optum.com/pdfs/In_case_of_emergency_or_war_en_web.pdf\" target=\"_blank\">https://livewell.optum.com/pdfs/In_case_of_emergency_or_war_en_web.pdf</a></li><li>Obecvsemina. (n.d.-b). <a href=\"https://www.obecvsemina.cz/e_download.php?file=data/editor/267cs_3.pdf&original=Blackout.pdf\" target=\"_blank\">https://www.obecvsemina.cz/e_download.php?file=data/editor/267cs_3.pdf&original=Blackout.pdf</a></li><li>Blackout | Portál krizového řízení HZS JHM. (n.d.). <a href=\"https://www.krizport.cz/rady/chytre-blondynky-radi/blackout\" target=\"_blank\">https://www.krizport.cz/rady/chytre-blondynky-radi/blackout</a></li><li>Česko připravilo Krizový Plán. tyto věci Byste Měli Mít Doma Pro Případ Nouze | TN.CZ. (n.d.-a). <a href=\"https://tn.nova.cz/zpravodajstvi/clanek/621889-cesko-pripravilo-krizovy-plan-tyto-veci-byste-meli-mit-doma-pro-pripad-nouze\" target=\"_blank\">https://tn.nova.cz/zpravodajstvi/clanek/621889-cesko-pripravilo-krizovy-plan-tyto-veci-byste-meli-mit-doma-pro-pripad-nouze</a></li><li>Jsme připraveni? | 72hodin. (n.d.). <a href=\"https://www.72h.gov.cz/cs\" target=\"_blank\">https://www.72h.gov.cz/cs</a></li><li>Ministerstvo vnitra ČR. (n.d.). Co si připravit. Retrieved December 3, 2025, from <a href=\"https://www.72h.gov.cz/cs/co-si-pripravit\" target=\"_blank\">https://www.72h.gov.cz/cs/co-si-pripravit</a></li><li>Krizport. (n.d.). Rady pro občany – výpadek elektrické energie. Retrieved December 3, 2025, from <a href=\"https://www.krizport.cz/rady/rady-pro-obcany-vypadek-elektricke-energie\" target=\"_blank\">https://www.krizport.cz/rady/rady-pro-obcany-vypadek-elektricke-energie</a></li><li>Hasičský záchranný sbor ČR. (n.d.). Ochrana obyvatelstva – výpadek dodávek elektrické energie (blackout). Retrieved December 3, 2025, from <a href=\"https://hzscr.gov.cz/clanek/ochrana-obyvatelstva-vypadek-dodavek-elektricke-energie-blackout.aspx\" target=\"_blank\">https://hzscr.gov.cz/clanek/ochrana-obyvatelstva-vypadek-dodavek-elektricke-energie-blackout.aspx</a></li><li>ČEZ Distribuce. (n.d.). Rady při poruchách. Retrieved December 3, 2025, from <a href=\"https://www.cezdistribuce.cz/cs/pro-zakazniky/co-delat-kdyz/rady-pri-poruchach\" target=\"_blank\">https://www.cezdistribuce.cz/cs/pro-zakazniky/co-delat-kdyz/rady-pri-poruchach</a></li><li>Pražská energetika. (n.d.). Co dělat při přerušení dodávky. Retrieved December 3, 2025, from <a href=\"https://www.pre.cz/cs/domacnosti/sluzby-zakaznikum/rady-a-tipy/co-delat-pri-preruseni-dodavky/\" target=\"_blank\">https://www.pre.cz/cs/domacnosti/sluzby-zakaznikum/rady-a-tipy/co-delat-pri-preruseni-dodavky/</a></li><li>Svět Outdooru. (n.d.). Jak vybrat čelovku. Retrieved December 3, 2025, from <a href=\"https://www.svetoutdooru.cz/vybaveni/jak-vybrat-celovku/\" target=\"_blank\">https://www.svetoutdooru.cz/vybaveni/jak-vybrat-celovku/</a></li><li>Alza. (n.d.). Jak vybrat záložní zdroj energie. Retrieved December 3, 2025, from <a href=\"https://www.alza.cz/jak-vybrat-zalozni-zdroj-energie\" target=\"_blank\">https://www.alza.cz/jak-vybrat-zalozni-zdroj-energie</a></li><li>Smartmania. (n.d.). Jak se připravit na blackout – powerbanky, solární panely. Retrieved December 3, 2025, from <a href=\"https://smartmania.cz/jak-se-pripravit-na-blackout-powerbanky-solarni-panely/\" target=\"_blank\">https://smartmania.cz/jak-se-pripravit-na-blackout-powerbanky-solarni-panely/</a></li><li>Elektrina.cz. (n.d.). Co dělat při výpadku proudu – blackout. Retrieved December 3, 2025, from <a href=\"https://elektrina.cz/co-delat-pri-vypadku-proudu-blackout\" target=\"_blank\">https://elektrina.cz/co-delat-pri-vypadku-proudu-blackout</a></li><li>Baterie-Aku.cz. (n.d.). Jak správně skladovat baterie. Retrieved December 3, 2025, from <a href=\"https://www.baterie-aku.cz/blog/jak-spravne-skladovat-baterie/\" target=\"_blank\">https://www.baterie-aku.cz/blog/jak-spravne-skladovat-baterie/</a></li><li>72hodin. (n.d.). Nouzové zásoby. Retrieved December 5, 2025, from <a href=\"https://www.72h.gov.cz/cs/nouzove-zasoby\" target=\"_blank\">https://www.72h.gov.cz/cs/nouzove-zasoby</a></li><li>Ministerstvo vnitra České republiky. (n.d.). Ministerstvo vnitra a Hasičský záchranný sbor ČR představují projekt 72 hodin – praktická příručka pro zvládání krizových situací. Retrieved December 5, 2025, from <a href=\"https://mv.gov.cz/clanek/ministerstvo-vnitra-a-hasicsky-zachranny-sbor-cr-predstavuji-projekt-72-hodin-prakticka-prirucka-pro-zvladani-krizovych-situaci.aspx\" target=\"_blank\">https://mv.gov.cz/clanek/ministerstvo-vnitra-a-hasicsky-zachranny-sbor-cr-predstavuji-projekt-72-hodin-prakticka-prirucka-pro-zvladani-krizovych-situaci.aspx</a></li><li>SSHR. (n.d.). Nejčastější dotazy. Retrieved December 5, 2025, from <a href=\"https://sshr.gov.cz/pro-verejnost/dotazy/\" target=\"_blank\">https://sshr.gov.cz/pro-verejnost/dotazy/</a></li><li>Hasičský záchranný sbor České republiky. (n.d.). Soběstačnost domácnosti za krizové situace po 72 hodin. Retrieved December 5, 2025, from <a href=\"https://hzscr.gov.cz/clanek/sobestacnost-domacnosti-za-krizove-situace-po-72-hodin.aspx\" target=\"_blank\">https://hzscr.gov.cz/clanek/sobestacnost-domacnosti-za-krizove-situace-po-72-hodin.aspx</a></li><li>Portál krizového řízení HZS JHM. (n.d.). Rady pro občany - Pitná voda. Retrieved December 5, 2025, from <a href=\"https://www.krizport.cz/rady/rady-pro-obcany-pitna-voda\" target=\"_blank\">https://www.krizport.cz/rady/rady-pro-obcany-pitna-voda</a></li><li>Rigad.cz. (n.d.). 72 hodin soběstačnosti – Nouzové potraviny a voda. Retrieved December 5, 2025, from <a href=\"https://www.rigad.cz/magazin/nouzove-jidlo-a-voda-co-opravdu-potrebujete-na-72-hodin-sobestacnosti\" target=\"_blank\">https://www.rigad.cz/magazin/nouzove-jidlo-a-voda-co-opravdu-potrebujete-na-72-hodin-sobestacnosti</a></li><li>Česká televize. (n.d.). S přípravou na krizové situace má pomoci příručka 72 hodin. ČT24. Retrieved December 5, 2025, from <a href=\"https://ct24.ceskatelevize.cz/clanek/domaci/s-pripravou-na-krizove-situace-ma-pomoci-prirucka-72-hodin-363658\" target=\"_blank\">https://ct24.ceskatelevize.cz/clanek/domaci/s-pripravou-na-krizove-situace-ma-pomoci-prirucka-72-hodin-363658</a></li><li>Měšec.cz. (n.d.). Pro případ krize mějte doma zásoby na 72 hodin, radí experti. Co pořídit a kolik vás to bude stát? Retrieved December 5, 2025, from <a href=\"https://www.mesec.cz/clanky/pro-pripad-krize-mejte-doma-zasoby-na-72-hodin-radi-experti-co-poridit-a-kolik-vas-to-bude-stat/\" target=\"_blank\">https://www.mesec.cz/clanky/pro-pripad-krize-mejte-doma-zasoby-na-72-hodin-radi-experti-co-poridit-a-kolik-vas-to-bude-stat/</a></li><li>Médium.cz. (n.d.). EU dlouhodobě doporučuje: Každý by měl mít doma zásoby na 72 hodin. Lze se tak vyhnout nebezpečí. Retrieved December 5, 2025, from <a href=\"https://medium.seznam.cz/clanek/udalosti247-eu-apeluje-na-obcany-kazdy-by-mel-mit-doma-zasoby-na-72-hodin-lze-se-tak-vyhnout-nebezpeci-195472\" target=\"_blank\">https://medium.seznam.cz/clanek/udalosti247-eu-apeluje-na-obcany-kazdy-by-mel-mit-doma-zasoby-na-72-hodin-lze-se-tak-vyhnout-nebezpeci-195472</a></li><li>Hasičský záchranný sbor České republiky. (n.d.). Krizové plánování. Retrieved December 5, 2025, from <a href=\"https://hzscr.gov.cz/clanek/krizove-rizeni-a-cnp-krizove-planovani-krizove-planovani.aspx\" target=\"_blank\">https://hzscr.gov.cz/clanek/krizove-rizeni-a-cnp-krizove-planovani-krizove-planovani.aspx</a></li><li>Hasičský záchranný sbor České republiky. (n.d.). Co si připravit na 72 hodin krizové situace [PDF]. Retrieved December 5, 2025, from <a href=\"https://hzscr.gov.cz/soubor/co-si-pripravit-na-72-hodin-krizove-situace-pdf.aspx\" target=\"_blank\">https://hzscr.gov.cz/soubor/co-si-pripravit-na-72-hodin-krizove-situace-pdf.aspx</a></li><li>Crate Club, LLC. (n.d.). Dlouhodobé skladování potravin (co získat a jak skladovat). Retrieved December 5, 2025, from <a href=\"https://crateclub.com/cs/blogs/clanky/long-term-food-storage-what-to-get-and-how-to-store\" target=\"_blank\">https://crateclub.com/cs/blogs/clanky/long-term-food-storage-what-to-get-and-how-to-store</a></li><li>Crate Club, LLC. (n.d.). Jak uspořádat nouzové zásoby potravin. Retrieved December 5, 2025, from <a href=\"https://crateclub.com/cs/blogs/loadout/how-to-organize-emergency-food-supply\" target=\"_blank\">https://crateclub.com/cs/blogs/loadout/how-to-organize-emergency-food-supply</a></li><li>AkcniCeny.cz. (n.d.). Příprava na krizové situace: praktický návod, jak zvládnout prvních 72 hodin. Magazín. Retrieved December 5, 2025, from <a href=\"https://www.akcniceny.cz/magazin/priprava-na-krizove-situace-prakticky-navod-jak-zvladnout-prvnich-72-hodin/\" target=\"_blank\">https://www.akcniceny.cz/magazin/priprava-na-krizove-situace-prakticky-navod-jak-zvladnout-prvnich-72-hodin/</a></li><li>Restaurantmichalov.cz. (n.d.). Potraviny bez chlazení – Praktické tipy na skladování a vaření. Retrieved December 5, 2025, from <a href=\"https://restaurantmichalov.cz/tag/potraviny-bez-chlazeni/\" target=\"_blank\">https://restaurantmichalov.cz/tag/potraviny-bez-chlazeni/</a></li><li>Bydleme Bezpěčně. (n.d.). Skladování potravin a zdravotní rizika. Retrieved December 5, 2025, from <a href=\"https://www.bydlemebezpecne.cz/skladovani-potravin-a-zdravotni-rizika/\" target=\"_blank\">https://www.bydlemebezpecne.cz/skladovani-potravin-a-zdravotni-rizika/</a></li><li>Skladon. (n.d.). Logistika e-shopu: Co je FIFO a jak s ním pracovat. Retrieved December 5, 2025, from <a href=\"https://skladon.com/cs/blog/logistika-e-shopu-co-je-to-fifo-a-jak-s-nim-pracovat/\" target=\"_blank\">https://skladon.com/cs/blog/logistika-e-shopu-co-je-to-fifo-a-jak-s-nim-pracovat/</a></li><li>Wikipedie. (n.d.). Metoda FIFO. Retrieved December 5, 2025, from <a href=\"https://cs.wikipedia.org/wiki/Metoda_FIFO\" target=\"_blank\">https://cs.wikipedia.org/wiki/Metoda_FIFO</a></li><li>Logos3pl. (n.d.). Vše, co potřebujete vědět o FIFO (First-In, First-Out) v logistice. Retrieved December 5, 2025, from <a href=\"https://logos3pl.com/cs/blog/everything-you-need-to-know-about-fifo-first-in-first-out-in-logistics/\" target=\"_blank\">https://logos3pl.com/cs/blog/everything-you-need-to-know-about-fifo-first-in-first-out-in-logistics/</a></li><li>Grit.eu. (n.d.). Metody řízení toku materiálu a zásob (FIFO, LIFO a FEFO). Retrieved December 5, 2025, from <a href=\"https://www.grit.eu/slovnicek-pojmu/metody-rizeni-toku-materialu-a-zasob-fifo-lifo-a-fefo\" target=\"_blank\">https://www.grit.eu/slovnicek-pojmu/metody-rizeni-toku-materialu-a-zasob-fifo-lifo-a-fefo</a></li><li>Evidentist. (n.d.). FIFO a FEFO: Pořádek ve skladu začíná při výdeji zboží. Retrieved December 5, 2025, from <a href=\"https://www.evidentist.cz/blog/fifo-a-fefo-poradek-ve-skladu-zacina-pri-vydeji-zbozi\" target=\"_blank\">https://www.evidentist.cz/blog/fifo-a-fefo-poradek-ve-skladu-zacina-pri-vydeji-zbozi</a></li><li>RTR.cz. (n.d.). Metody řízení zásob – techniky pro efektivní skladování. Retrieved December 5, 2025, from <a href=\"https://rtr.cz/efektivni-metody-rizeni-zasob/\" target=\"_blank\">https://rtr.cz/efektivni-metody-rizeni-zasob/</a></li><li>Zdravotnický deník. (2024, February). Jak na povinné zásoby léků? SÚKL vysvětluje. Retrieved December 5, 2025, from <a href=\"https://www.zdravotnickydenik.cz/2024/02/jak-na-povinne-zasoby-leku-sukl-vysvetluje/\" target=\"_blank\">https://www.zdravotnickydenik.cz/2024/02/jak-na-povinne-zasoby-leku-sukl-vysvetluje/</a></li><li>Lekarnici.cz. (2024, August). Konec prázdnin je ideální příležitostí k vytřídění lékárničky. Nepoužitelné léky patří pouze do lékárny. Retrieved December 5, 2025, from <a href=\"https://lekarnici.cz/konec-prazdnin-je-idealni-prilezitosti-k-vytrideni-lekarnicky-nepouzitelne-leky-patri-pouze-do-lekarny/\" target=\"_blank\">https://lekarnici.cz/konec-prazdnin-je-idealni-prilezitosti-k-vytrideni-lekarnicky-nepouzitelne-leky-patri-pouze-do-lekarny/</a></li><li>Mountfield.cz. (n.d.). Jak správně skladovat krmivo? Retrieved December 5, 2025, from <a href=\"https://www.mountfield.cz/poradna/jak-spravne-skladovat-krmivo\" target=\"_blank\">https://www.mountfield.cz/poradna/jak-spravne-skladovat-krmivo</a></li><li>ZooRoyal.cz. (n.d.). Skladování krmiva pro kočky: Jak ho udržet čerstvé? Retrieved December 5, 2025, from <a href=\"https://www.zooroyal.cz/inspirace/kocky/skladovani-krmiva-pro-kocky/\" target=\"_blank\">https://www.zooroyal.cz/inspirace/kocky/skladovani-krmiva-pro-kocky/</a></li><li>Fera24.cz. (n.d.). Jak správně skladovat krmivo pro psy a kočky? Rady a tipy. Retrieved December 5, 2025, from <a href=\"https://fera24.cz/spravne-skladovani-krmiva-pro-psy-a-kocky.html\" target=\"_blank\">https://fera24.cz/spravne-skladovani-krmiva-pro-psy-a-kocky.html</a></li><li>Vetexpert shop. (n.d.). Jak správně skladovat krmiva? Retrieved December 5, 2025, from <a href=\"https://www.vetexpert-shop.cz/blog/jak-spravne-skladovat-krmiva/\" target=\"_blank\">https://www.vetexpert-shop.cz/blog/jak-spravne-skladovat-krmiva/</a></li><li>Český červený kříž. (n.d.). Krizová připravenost. Zvládneš to! Retrieved December 5, 2025, from <a href=\"https://zvladnesto.cervenykriz.eu/krizova-pripravenost/\" target=\"_blank\">https://zvladnesto.cervenykriz.eu/krizova-pripravenost/</a></li><li>Portál krizového řízení HZS JHM. (n.d.). Rady pro občany - BLACKOUT. Retrieved December 5, 2025, from <a href=\"https://www.krizport.cz/rady/rady-pro-obcany-blackout\" target=\"_blank\">https://www.krizport.cz/rady/rady-pro-obcany-blackout</a></li><li>Vital, F. (2025, April 29). How to drive in case of a general blackout? Ara in English. Retrieved December 5, 2025, from <a href=\"https://en.ara.cat/cars/how-to-drive-in-case-of-general-blackout_1_5362570.html\" target=\"_blank\">https://en.ara.cat/cars/how-to-drive-in-case-of-general-blackout_1_5362570.html</a></li><li>Gruntify. (2023, November 13). Offline mobile apps: Optimizing emergency response with maps and workflows - Gruntify. Retrieved December 5, 2025, from <a href=\"https://www.gruntify.com/optimizing-emergency-response-with-offline-mobile-apps-maps-and-workflows/\" target=\"_blank\">https://www.gruntify.com/optimizing-emergency-response-with-offline-mobile-apps-maps-and-workflows/</a></li><li>Ready.gov. (2025). People with Disabilities. Retrieved December 5, 2025, from <a href=\"https://www.ready.gov/people-disabilities\" target=\"_blank\">https://www.ready.gov/people-disabilities</a></li><li>Newstream. (n.d.). Jak přežít blackout. Co si připravit pro krizovou situaci. Retrieved December 5, 2025, from <a href=\"https://www.newstream.cz/enjoy/jak-prezit-blackout-co-si-pripravit-pro-krizovou-situaci\" target=\"_blank\">https://www.newstream.cz/enjoy/jak-prezit-blackout-co-si-pripravit-pro-krizovou-situaci</a></li></ul>"
+					]
+				}
+			],
+			"questions": []
+		}
+	],
+	"checklists": [
+		{
+			"id": 1,
+			"title": "Energie a osvětlení",
+			"items": [
+				"Zásoba baterií minimálně na týden",
+				"Nabité powerbanky (ideálně více kusů) nebo jiný záložní zdroj",
+				"Solární panel nebo generátor jako záložní zdroj",
+				"Dostatečné nouzové osvětlení (baterky, čelovky, lampy)",
+				"Funkční baterky/čelovky pro každého člena domácnosti",
+				"Svíčky nebo petrolejové lampy jako doplňkový zdroj světla",
+				"Detektor kouře/plynu s náhradními bateriemi",
+				"Vypnuté a odpojené spotřebiče po výpadku elektřiny"
+			]
+		},
+		{
+			"id": 2,
+			"title": "Voda a potraviny",
+			"items": [
+				"Balená pitná voda: 2 l na osobu a den × 3 dny + rezerva",
+				"Konzervy: maso, ryby, zelenina, luštěniny",
+				"Suché potraviny: rýže, těstoviny, ovesné vločky",
+				"Trvanlivé mléko (UHT) a trvanlivé pečivo",
+				"Energetické tyčinky, sušené ovoce, čokoláda",
+				"Plynový vařič + náhradní kartuše + zápalky",
+				"Manuální otvírák na konzervy",
+				"Krmivo a voda pro domácí zvířata",
+				"Pravidelná rotace zásob (FIFO) a kontrola expirace"
+			]
+		},
+		{
+			"id": 3,
+			"title": "Komunikace a informace",
+			"items": [
+				"Rádio na baterie (FM/AM) nebo na kliku + zásoba akumulátorů/baterií",
+				"Plně nabitá powerbanka (min. 20 000 mAh) a nabíječka do auta/solární panel",
+				"Papírový seznam kontaktů a klíčových informací (frekvence ČRo, IZS)",
+				"Stažené offline mapy a digitální kopie důležitých dokumentů",
+				"Domluvený rodinný a komunitní krizový plán (srazová místa, sousedská signalizace)"
+			]
+		},
+		{
+			"id": 4,
+			"title": "Mobilita a orientace",
+			"items": [
+				"Baterky nebo čelovky s náhradními bateriemi",
+				"Reflexní nebo výrazné oblečení",
+				"Papírová mapa a papírový seznam kontaktů",
+				"Powerbanky pro mobil a světlo"
+			]
+		},
+		{
+			"id": 5,
+			"title": "Bezpečí domácnosti",
+			"items": [
+				"Zajištěné vstupy (zámky, mechanické zabezpečení)",
+				"Základní hasicí prostředek (hasičák nebo hasicí sprej)",
+				"Bezpečné prostředí pro pohyb po tmě (volné průchody)",
+				"Teplé přikrývky, spacáky a termo oblečení",
+				"Hotovost v menších bankovkách a osobní doklady"
+			]
+		},
+		{
+			"id": 6,
+			"title": "Hygiena a odpad",
+			"items": [
+				"Základní hygienické potřeby (toaletní papír, mýdlo, hygiena)",
+				"Dezinfekce rukou a vlhčené utěrky",
+				"Uzavíratelné nádoby pro náhradní toaletu",
+				"Bezpečné odkládání a třídění odpadu"
+			]
+		},
+		{
+			"id": 7,
+			"title": "Zdravotnické potřeby",
+			"items": [
+				"Pravidelně užívané léky – zásoba minimálně na 7 dní",
+				"Léky proti bolesti, horečce a průjmu",
+				"Dezinfekce na rány a dezinfekce na ruce",
+				"Obvazy, náplasti, jednorázové rukavice",
+				"Škrtidlo a izotermická záchranářská fólie",
+				"Respirátory a teploměr",
+				"Pinzeta a nůžky",
+				"Seznam užívaných léků a kontakty na lékaře",
+				"Chladicí box s vložkami pro léky citlivé na teplotu"
+			]
+		}
+	]
+}

@@ -1,0 +1,51 @@
+{
+	"sections": [
+		{
+			"id": 1000,
+			"title": "Blackout",
+			"keywords": [],
+			"text": "",
+			"subsections": [
+				{
+					"id": 1001,
+					"default": true,
+					"title": "Co je blackout?",
+					"text": [
+						"Blackout je situace, kdy dojde <strong>k dlouhodobému výpadku elektrického proudu</strong> v určité oblasti. Může být způsoben různými faktory, jako jsou přírodní katastrofy, technické poruchy nebo dokonce i teroristické útoky. V případě výpadku proudu je vhodné být připraven, protože v dnešní době je velké množství informačních kanálů a zařízení závislých na elektrické energii.",
+						"V případě výpadku elektřiny se ne vždy musí nutně jednat o blackout -- může se odehrávat například plánovaná odstávka elektřiny, která je ohlášená předem (například na úředních deskách nebo u příslušného dodavatele elektřiny). I v těchto případech je tento dokument užitečný, protože poskytuje rady a tipy, jak se na takovou situaci připravit <strong>pro různé cílové skupiny</strong>."
+					]
+				},
+				{
+					"id": 1002,
+					"default": true,
+					"title": "Proč se připravit na blackout?",
+					"text": [
+						"V případě blackoutu může dojít k narušení běžného chodu domácnosti i společnosti. Je důležité mít připravený plán, jak se v takové situaci zachovat a zajistit si základní potřeby, jako jsou například potraviny, voda a léky. Příprava na blackout může zahrnovat také pořízení záložních zdrojů energie, jako jsou generátory nebo solární panely.",
+						"Blackout většinou nastává nečekaně a může trvat od několika hodin až po několik dní či týdnů. Během této doby mohou být ovlivněny různé služby, jako je zásobování vodou, komunikace, doprava a zdravotní péče."
+					]
+				},
+				{
+					"id": 1003,
+					"default": true,
+					"title": "Co je cílem?",
+					"text": [
+						"Tento dokument je určen pro širokou veřejnost. Jeho struktura myslí na to, že čtenáři mohou bydlet na různých místech -- v bytě či v rodinném domě, disponují různými nástroji v domácnosti a mají různé možnosti zásobování. Na konci dokumentu se nachází seznamy doporučení, které si čtenář může opatřit předem, aby byl se mohl podle obsahu dané kapitoly připravit na případný výpadek elektřiny.",
+						"Cílem tohoto dokumentu je poskytnout informace a rady, jak se připravit na případný blackout. Je důležité být informován, protože správná příprava může výrazně zlepšit schopnost zvládnout tuto situaci. Hlavní pravidla pro kvalitní přípravu jsou napanikařit, zachovat klid a jednat rozumně.",
+						"Dokument bude rozdělen do několika sekcí, které se budou věnovat různým aspektům přípravy na blackout, včetně zásobování potravinami, vodou, léky a dalšími nezbytnostmi.",
+						"Je <strong>velmi doporučené si dokument vytisknout na papír nebo stáhnout do zařízení tak, aby byl dostupný i případě výpadku elektřiny</strong> (například do čtečky elektronických knih s dlouhou výdrží baterie)."
+					]
+				},
+				{
+					"id": 1004,
+					"default": true,
+					"title": "Nouzové kontakty a informace",
+					"text": [
+						"V každém případě je, nezávisle na lokalitě, důležité mít k dispozici základní kontakty: <ul><li>Policie: 158</li><li>Hasiči: 150</li><li>Záchranná služba: 155</li><li>Linka tísňového volání: 112</li></ul>Tyto kontakty <strong>nejsou určeny pro poskytování obecných informací veřejnosti</strong>, proto je nutné na ně volat pouze v případě stavu ohrožujícího život nebo zdraví.",
+						"Pro sledování aktuálních informací o krizových situacích a pro případné přivolání nouzové pomoci slouží <strong>aplikace Záchranka</strong>, kterou je možné si předem nainstalovat do mobilního telefonu. Tato aplikace umožňuje i zaslání polohy volajícího z mobilního telefonu záchranné službě, což může být velmi užitečné v případě potřeby rychlé pomoci. Dále nabízí informace o první pomoci a výstrahy před nebezpečnými situacemi.",
+						"<strong>V případě jakékoliv krizové situace je také důležité sledovat oficiální informace z důvěryhodných zdrojů, jako jsou státní krizové weby (např. 72h.gov.cz), veřejnoprávní média (Český rozhlas, Česká televize), místní úřady a úřední desky v dané obci</strong>."
+					]
+				}
+			]
+		}
+	]
+}
