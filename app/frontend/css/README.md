@@ -36,7 +36,9 @@ Tento design systém poskytuje **konzistentní a přístupné světlé téma** p
 -   **`Form.css`:** Styly pro stránku dotazníku/formuláře
 -   **`Results.css`:** Styly pro stránku výsledků
 -   **`Utilities.css`:** Další utilitární komponenty (karty, odznaky, upozornění, mřížka)
--   **`AtomsSx.js`:** Styly `sx` komponent MUI (ne CSS, používá `sx` props s povědomím o tématu)
+-   **`Atoms.css`:** Pomocné utilitární třídy (mezery apod.)
+-   **`Nav.css`:** Styly navigace na stránce výsledků (`ResultsNav`)
+-   **`../atoms/AtomsSx.js`:** Styly `sx` komponent MUI (ne CSS, používá `sx` props s povědomím o tématu)
 
 ---
 
@@ -46,7 +48,7 @@ Tento design systém poskytuje **konzistentní a přístupné světlé téma** p
 -   **Konzistentní mezery** pomocí CSS proměnných
 -   **Plynulé přechody** a decentní animace
 -   **Jasná vizuální hierarchie**
--   **Responzivní** esponzivní design
+-   **Responzivní** design
 -   **Přístupné kontrastní poměry**
 -   **Zaoblení rohů** (`border-radius`) a stíny
 -   Komponenty **MUI stylované přes `SX` props**, nikoli globální CSS
@@ -79,7 +81,7 @@ Tento design systém poskytuje **konzistentní a přístupné světlé téma** p
 
 ## Typografie
 
--   **Font Family:** Inter, systémové fonty
+-   **Font Family:** Roboto, systémové fonty
 -   **H1:** $2.5\text{rem}$ ($40\text{px}$), tloušťka $700$
 -   **H2:** $2\text{rem}$ ($32\text{px}$), tloušťka $600$
 -   **H3:** $1.5\text{rem}$ ($24\text{px}$), tloušťka $600$

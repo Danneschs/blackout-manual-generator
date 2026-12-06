@@ -8,8 +8,6 @@ Tento server používá knihovnu **Playwright** pro generaci PDF z HTML.
 npm install
 ```
 
-This will install Express, Playwright, and CORS dependencies. Playwright will automatically download the necessary browser binaries.
-
 Toto nainstaluje Express, Playwright a CORS závislosti. Playwright sám nainstaluje potřebné závislosti, ale lze to vynutit příkazem
 
 ```bash

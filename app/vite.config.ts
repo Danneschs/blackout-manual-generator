@@ -62,11 +62,11 @@ AddDefaultCharset UTF-8
 		base: BASE_PATH,
 		resolve: {
 			alias: {
-				"@src": path.resolve(__dirname, "./src"),
-				"@atoms": path.resolve(__dirname, "./src/atoms"),
-				"@components": path.resolve(__dirname, "./src/components"),
-				"@pages": path.resolve(__dirname, "./src/pages"),
-				"@css": path.resolve(__dirname, "./src/css"),
+				"@src": path.resolve(__dirname, "./frontend"),
+				"@atoms": path.resolve(__dirname, "./frontend/atoms"),
+				"@components": path.resolve(__dirname, "./frontend/components"),
+				"@pages": path.resolve(__dirname, "./frontend/pages"),
+				"@css": path.resolve(__dirname, "./frontend/css"),
 				"@data": path.resolve(__dirname, "./data"),
 			},
 		},

@@ -38,6 +38,10 @@ Možnost tisku nebo stažení výsledku jako PDF
 
 Projekt je tvořen v React frameworku (Vite).
 
+Všechny příkazy se spouští ve složce `app/`:
+
+    cd app
+
 **Instalace závislostí:**
     `npm install`
 
@@ -50,29 +54,39 @@ Projekt je tvořen v React frameworku (Vite).
 **Náhled produkční verze:**
     `npm run preview`
 
+**Backend pro generování PDF:**
+Stažení výsledku jako PDF vyžaduje běžící server (výchozí adresa `http://localhost:3001`, Vite na něj přesměrovává požadavky `/api`). Spouští se v samostatném terminálu:
+
+    cd app/server
+    npm install
+    npm start
+
+Podrobnosti v [app/server/README.md](app/server/README.md).
+
 ## Struktura projektu
 
-- **`data/`** - Data pro jednotlivé dotazníky (json)
+Kód aplikace je ve složce `app/`, dokumentace semestrální práce (LaTeX) ve složce `doc/`.
 
-- **`dist/`** - Produkční build (generuje se při `npm run build`)
+- **`app/data/`** - Data pro jednotlivé dotazníky (json)
 
-- **`node_modules/`** - Nainstalované npm balíčky
+- **`app/dist/`** - Produkční build (generuje se při `npm run build`)
 
-- **`public/`** - Statické soubory (obrázky, fonty, atd.)
+- **`app/node_modules/`** - Nainstalované npm balíčky
 
-- **`server/`** - Backend server
+- **`app/public/`** - Statické soubory (obrázky, fonty, atd.)
 
-- **`src/`** - Hlavní zdrojový kód aplikace
+- **`app/server/`** - Backend server pro generování PDF
+
+- **`app/frontend/`** - Hlavní zdrojový kód aplikace
     - **`atoms/`** - Atomické komponenty (button, select, atd.)
     - **`components/`** - React komponenty (formuláře, atd.)
     - **`css/`** - CSS/styling soubory
     - **`pages/`** - Stránky aplikace
-    - **`scripts/`** - Utility skripty
     - **`types/`** - TypeScript typy
 
-- **`package.json`** - Konfigurace projektu a seznam závislostí
+- **`app/package.json`** - Konfigurace projektu a seznam závislostí
 
-- **`vite.config.js`** - Konfigurace Vite build tool
+- **`app/vite.config.ts`** - Konfigurace Vite build tool
 
 ## Struktura dat
 

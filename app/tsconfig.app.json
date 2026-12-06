@@ -27,13 +27,13 @@
 		/* Path Aliases */
 		"baseUrl": ".",
 		"paths": {
-			"@src/*": ["src/*"],
-			"@atoms/*": ["src/atoms/*"],
-			"@components/*": ["src/components/*"],
-			"@pages/*": ["src/pages/*"],
-			"@css/*": ["src/css/*"],
+			"@src/*": ["frontend/*"],
+			"@atoms/*": ["frontend/atoms/*"],
+			"@components/*": ["frontend/components/*"],
+			"@pages/*": ["frontend/pages/*"],
+			"@css/*": ["frontend/css/*"],
 			"@data/*": ["data/*"]
 		}
 	},
-	"include": ["src"]
+	"include": ["frontend"]
 }
